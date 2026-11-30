@@ -1,0 +1,55 @@
+Cronjob Response: optirfp-linkedin-daily
+(job_id: d0ba9894a668)
+-------------
+
+Headline: How many buzzwords are in your first paragraph?
+Topic: specificity
+Content library: 43 headlines, 12 templates
+Generated at: 2026-11-29T08:00:57.674713
+Sun Nov 29 08:00:57 AM EST 2026: Starting OptiRFP daily post v2.0 (expanded content)...
+Sun Nov 29 08:00:57 AM EST 2026: Generated headline: How many buzzwords are in your first paragraph?
+Sun Nov 29 08:00:57 AM EST 2026: Topic: specificity
+Sun Nov 29 08:00:57 AM EST 2026: Using expanded content library v2.0
+Sun Nov 29 08:00:57 AM EST 2026: Generating image with compositor...
+Sun Nov 29 08:01:13 AM EST 2026: Image generated: /home/herby/.hermes/generated_images/optirfp_specificity____ID___.png
+Sun Nov 29 08:01:13 AM EST 2026: Uploading to Drive...
+/home/herby/.hermes/hermes-agent/venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.16) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+Sun Nov 29 08:01:18 AM EST 2026: Drive URL: https://drive.google.com/uc?export=view&id=1p3wFmIwjUwOJA24XesUi4mAscGwI-S0F
+Sun Nov 29 08:01:18 AM EST 2026: Posting to LinkedIn...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b0c2221d3271b9fa21f9911\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"How many buzzwords are in your first paragraph?\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your advantage.\\n\\nMirror their terminology. Reflect their priorities. Use their language like it was your first.\\n\\nThe closer you match their mental model, the easier you are to select.\\n\\n#RFPResponse #GovTech #B2B #SalesStrategy #ProposalTips\",\"channelId\":\"6a7f74bcb2d9d577437af9a4\",\"channelService\":\"linkedin\",\"dueAt\":\"2026-11-30T03:49:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-11-29T13:01:19.543Z\",\"updatedAt\":\"2026-11-29T13:01:21.142Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1p3wFmIwjUwOJA24XesUi4mAscGwI-S0F\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1p3wFmIwjUwOJA24XesUi4mAscGwI-S0F\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"How many buzzwords are in your first paragraph?\\n\\nPeople trust what looks familiar. It's cognitive bi\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"LinkedInPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[298,310],\"text\":\"#RFPResponse\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#GovTech\",\"indices\":[311,319],\"text\":\"#GovTech\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=GovTech\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[320,324],\"text\":\"#B2B\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=B2B\"},{\"type\":\"hashtag\",\"content\":\"#SalesStrategy\",\"indices\":[325,339],\"text\":\"#SalesStrategy\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=SalesStrategy\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[340,353],\"text\":\"#ProposalTips\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=ProposalTips\"}],\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":148,\"resetSeconds\":754},{\"remaining\":582,\"resetSeconds\":52073},{\"remaining\":1158,\"resetSeconds\":1207606}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sun Nov 29 08:01:21 AM EST 2026: Posting to Facebook...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b0c2221b0c89c1e602e336b\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"How many buzzwords are in your first paragraph?\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your advantage.\\n\\nMirror their terminology. Reflect their priorities. Use their language like it was your first.\\n\\nThe closer you match their mental model, the easier you are to select.\\n\\n#RFPResponse #GovTech #B2B #SalesStrategy #ProposalTips\",\"channelId\":\"6a7f7476b2d9d577437af67f\",\"channelService\":\"facebook\",\"dueAt\":\"2026-11-29T14:10:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-11-29T13:01:21.699Z\",\"updatedAt\":\"2026-11-29T13:01:21.730Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1p3wFmIwjUwOJA24XesUi4mAscGwI-S0F\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1p3wFmIwjUwOJA24XesUi4mAscGwI-S0F\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"How many buzzwords are in your first paragraph?\\n\\nPeople trust what looks familiar. It's cognitive bi\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"FacebookPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[298,310],\"text\":\"#RFPResponse\",\"url\":\"https://www.facebook.com/hashtag/RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#GovTech\",\"indices\":[311,319],\"text\":\"#GovTech\",\"url\":\"https://www.facebook.com/hashtag/GovTech\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[320,324],\"text\":\"#B2B\",\"url\":\"https://www.facebook.com/hashtag/B2B\"},{\"type\":\"hashtag\",\"content\":\"#SalesStrategy\",\"indices\":[325,339],\"text\":\"#SalesStrategy\",\"url\":\"https://www.facebook.com/hashtag/SalesStrategy\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[340,353],\"text\":\"#ProposalTips\",\"url\":\"https://www.facebook.com/hashtag/ProposalTips\"}],\"title\":null,\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":147,\"resetSeconds\":750},{\"remaining\":581,\"resetSeconds\":52070},{\"remaining\":1157,\"resetSeconds\":1207603}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sun Nov 29 08:01:21 AM EST 2026: DONE - Posted with expanded content variety
+
+To stop or manage this job, send me a new message (e.g. "stop reminder optirfp-linkedin-daily").

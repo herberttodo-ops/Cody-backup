@@ -33,11 +33,6 @@
   "agents": {
     "defaults": {
       "workspace": "/home/herby/.openclaw/workspace",
-      "heartbeat": {
-        "model": "ollama/llama3.2:3b",
-        "lightContext": true,
-        "isolatedSession": true
-      },
       "models": {
         "openrouter/auto": {
           "alias": "OpenRouter"
@@ -171,15 +166,23 @@
     }
   },
   "wizard": {
-    "lastRunAt": "2026-09-01T18:29:04.693Z",
-    "lastRunVersion": "2026.8.1",
+    "lastRunAt": "2026-11-30T01:49:44.956Z",
+    "lastRunVersion": "2026.11.12",
     "lastRunCommand": "doctor",
     "lastRunMode": "local"
   },
   "meta": {
-    "lastTouchedVersion": "2026.8.1",
+    "lastTouchedVersion": "2026.11.12",
     "migrations": {
-      "modelPolicyAllowlist": true
+      "modelPolicyAllowlist": true,
+      "utilityModelSeparation": true,
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true,
+      "webhookListeners": {
+        "telegram": [],
+        "feishu": [],
+        "nextcloud-talk": []
+      }
     }
   },
   "skills": {

@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 176
+        "completed": 177
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-11-30T04:30:00-05:00",
-      "last_run_at": "2026-11-28T04:33:27.794524-05:00",
+      "next_run_at": "2026-12-01T04:30:00-05:00",
+      "last_run_at": "2026-11-29T04:32:51.391547-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram:___ID___",
@@ -38,8 +38,8 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-11-29T04:31:06.173958-05:00",
-        "by": "herby-Virtual-Machine:1338546:c93b23ef8e7d4f819a8745bc6a739752"
+        "at": "2026-11-30T04:31:15.812949-05:00",
+        "by": "herby-Virtual-Machine:2113356:1a1b8f5b58b24151a8d9554b8814639d"
       },
       "failure_streak": 0
     },
@@ -63,15 +63,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 131
+        "completed": 132
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-11-29T08:00:00-05:00",
-      "last_run_at": "2026-11-28T08:01:16.405611-05:00",
+      "next_run_at": "2026-11-30T08:00:00-05:00",
+      "last_run_at": "2026-11-29T08:01:23.636952-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram",
@@ -157,15 +157,15 @@
       "schedule_display": "0 8,12,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 185
+        "completed": 188
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-15T19:55:41.454702-04:00",
-      "next_run_at": "2026-11-29T08:00:00-05:00",
-      "last_run_at": "2026-11-28T16:14:29.250417-05:00",
+      "next_run_at": "2026-11-30T08:00:00-05:00",
+      "last_run_at": "2026-11-29T16:07:35.432487-05:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 400: Provider returned error",
       "last_delivery_error": null,
@@ -180,7 +180,7 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
-      "failure_streak": 1
+      "failure_streak": 4
     },
     {
       "id": "c0c3d0c3835c",
@@ -311,15 +311,15 @@
       "schedule_display": "0 */4 * * *",
       "repeat": {
         "times": null,
-        "completed": 429
+        "completed": 435
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T18:37:03.954111-04:00",
-      "next_run_at": "2026-11-29T08:00:00-05:00",
-      "last_run_at": "2026-11-29T04:00:50.401158-05:00",
+      "next_run_at": "2026-11-30T08:00:00-05:00",
+      "last_run_at": "2026-11-30T04:00:09.301832-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -417,19 +417,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 61
+        "completed": 62
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-11-29T08:00:00-05:00",
-      "last_run_at": "2026-11-28T08:11:02.978576-05:00",
+      "next_run_at": "2026-11-30T08:00:00-05:00",
+      "last_run_at": "2026-11-29T08:15:46.492793-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-11-28T08:10:47-05:00] === LotSignal Daily Pipeline ===\n[2026-11-28T08:10:47-05:00] Generating draft...\n[2026-11-28T08:10:59-05:00] Draft generated: draft_20261128_081047\n[2026-11-28T08:10:59-05:00] Running compliance check...\n[2026-11-28T08:10:59-05:00] Compliance result: PASS\n[2026-11-28T08:10:59-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-11-29T08:15:45-05:00] === LotSignal Daily Pipeline ===\n[2026-11-29T08:15:45-05:00] Generating draft...",
       "last_delivery_error": null,
-      "failure_streak": 38,
+      "failure_streak": 39,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -467,15 +467,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 64
+        "completed": 65
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-11-29T10:00:00-05:00",
-      "last_run_at": "2026-11-28T10:00:24.730458-05:00",
+      "next_run_at": "2026-11-30T10:00:00-05:00",
+      "last_run_at": "2026-11-29T10:00:35.715894-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -517,15 +517,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 63
+        "completed": 64
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-11-29T12:30:00-05:00",
-      "last_run_at": "2026-11-28T12:30:03.501573-05:00",
+      "next_run_at": "2026-11-30T12:30:00-05:00",
+      "last_run_at": "2026-11-29T12:30:13.270419-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -567,15 +567,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 63
+        "completed": 64
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-11-29T14:00:00-05:00",
-      "last_run_at": "2026-11-28T14:00:25.667953-05:00",
+      "next_run_at": "2026-11-30T14:00:00-05:00",
+      "last_run_at": "2026-11-29T14:00:37.902455-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -617,15 +617,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 59
+        "completed": 60
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T10:43:30.605842-04:00",
-      "next_run_at": "2026-11-29T09:00:00-05:00",
-      "last_run_at": "2026-11-28T09:00:06.354460-05:00",
+      "next_run_at": "2026-11-30T09:00:00-05:00",
+      "last_run_at": "2026-11-29T09:00:16.805887-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -667,15 +667,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 641
+        "completed": 653
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-06T21:26:33.721625-04:00",
-      "next_run_at": "2026-11-29T06:00:00-05:00",
-      "last_run_at": "2026-11-29T04:00:49.559074-05:00",
+      "next_run_at": "2026-11-30T06:00:00-05:00",
+      "last_run_at": "2026-11-30T04:00:07.475205-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -693,5 +693,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-11-29T04:31:06.174372-05:00"
+  "updated_at": "2026-11-30T04:31:15.813221-05:00"
 }

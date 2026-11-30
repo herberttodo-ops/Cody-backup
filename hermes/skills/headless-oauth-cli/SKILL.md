@@ -74,6 +74,11 @@ The `#` is part of the OAuth state parameter, not a fragment separator.
 | Claude Code | `claude auth login --console` | `authcode#state` |
 | Claude Code (Max) | `claude setup-token` | `authcode#state` |
 | GitHub CLI | `gh auth login` | Device code |
+| YouTube Data API | `~/.hermes/scripts/youtube_oauth_device.py` | Device code via Google device flow |
+
+## Provider-Specific Recovery
+
+- **YouTube OAuth `invalid_grant` in pipelines**: See `references/___LONG_STRING___.md` for error signature, diagnostic steps, and recovery workflow when automated YouTube uploads fail (Tales Untold, etc.)
 
 ## Troubleshooting
 
