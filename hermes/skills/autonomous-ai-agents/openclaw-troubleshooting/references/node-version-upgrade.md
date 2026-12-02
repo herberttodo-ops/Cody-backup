@@ -7,40 +7,49 @@ OpenClaw requires specific Node.js versions. When the system Node is too old or 
 ```bash
 node --version
 # OpenClaw 2026.8.x requires: >=22.22.3 <23, >=24.15.0 <25, or >=25.9.0 <26
+# IMPORTANT: Even though v22.22.3 is in the supported range, OpenClaw v2026.11.x+
+# uses DisposableStack which may not be fully available in v22.22.3.
+# Prefer Node v26 (tested stable) when possible.
+
+# Test DisposableStack before trusting the version string:
+node -e "console.log('DisposableStack:', typeof DisposableStack !== 'undefined')"
 ```
 
 ## Installing Node.js Without Sudo
 
 When you cannot modify system Node (no sudo access), install locally:
 
-### Using `n` (Node version manager)
+### Manual Download (recommended, fastest path)
 ```bash
-# Install n using current npm
-npm install -g n
+cd /tmp
+curl -fsSL "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.xz" -o node.tar.xz
+tar -xf node.tar.xz
 
-# Install and use Node 26
+# Verify DisposableStack before installing
+/tmp/node-v26.13.1-linux-x64/bin/node -e "console.log('DisposableStack:', typeof DisposableStack !== 'undefined')"
+# Must print: DisposableStack: true
+
+# Install permanently (syncs to ~/.local/node, used by systemd service)
+rsync -a /tmp/node-v26.13.1-linux-x64/ ~/.local/node/
+
+# Verify
+~/.local/node/bin/node --version  # v26.13.1
+```
+
+### Using `n` version manager (installs to ~/.n)
+```bash
+npm install -g n
 export N_PREFIX=$HOME/.n
 mkdir -p $N_PREFIX
 n 26
-
-# Add to PATH (also add to ~/.bashrc for persistence)
 export PATH="$N_PREFIX/bin:$PATH"
-
-# Verify
-node --version  # v26.8.1
+node --version  # v26.x
 ```
 
-### Manual Download (fallback)
+### Using apt (requires sudo)
 ```bash
-cd /tmp
-curl -O https://nodejs.org/dist/v26.8.1/node-v26.8.1-linux-x64.tar.xz
-tar -xf node-v26.8.1-linux-x64.tar.xz
-
-# Use directly
-/tmp/node-v26.8.1-linux-x64/bin/node --version
-
-# Or add to PATH
-export PATH="/tmp/node-v26.8.1-linux-x64/bin:$PATH"
+sudo apt update
+sudo apt upgrade -y nodejs
 ```
 
 ## Restarting OpenClaw After Node Change

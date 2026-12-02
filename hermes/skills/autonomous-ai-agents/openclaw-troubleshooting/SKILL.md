@@ -73,6 +73,8 @@ sudo apt upgrade -y nodejs
 
 **Symptom:** Error: `"another Gateway owns that state directory"` or database locked errors.
 
+**Symptom (crash loop):** Gateway crashes on startup with restart counter climbing rapidly (>1000). Check `journalctl --user -u openclaw-gateway` for `live-owner` errors or stale lock references.
+
 **Fix - Kill zombie processes:**
 ```bash
 # Find what's holding the database
@@ -89,8 +91,22 @@ sleep 3
 fuser ~/.openclaw/state/openclaw.sqlite
 # Should return nothing ("No processes using file")
 
+# Clear stale lock files that survive crashes
+rm -f ~/.openclaw/tmp/openclaw-1000/*.lock
+
 # Now retry migration
 openclaw doctor --fix
+```
+
+**Fix - Recover locks via CLI (when zombie PIDs still hold state):**
+```bash
+# Step 1: Check status and get confirmation code
+openclaw gateway recover-lock --json
+# → Returns "confirmation": "<hex-string>"
+
+# Step 2: Confirm recovery (only if NO other gateway is actually running)
+openclaw gateway recover-lock --confirm <hex-string> --json
+# → {"recovered": true, "removed": N}
 ```
 
 ---
@@ -255,6 +271,10 @@ curl -s -H "Cache-Control: no-cache" http://localhost:18789/ > /dev/null
 ```
 
 ---
+
+## Gateway Boot Time Expectation
+
+After restart, the gateway health endpoint (`curl localhost:18789/health`) does not respond until the full ~55–60s bootstrap completes: state schema check, config auth, session admission, spawn broker startup. The process runs through startup phases in the logs; wait for `gateway.server-start-import` and `sessions.admission` to finish before declaring it dead.
 
 ## Diagnostic Commands
 
