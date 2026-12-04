@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 180
+        "completed": 181
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-04T04:30:00-05:00",
-      "last_run_at": "2026-12-02T04:32:48.707677-05:00",
+      "next_run_at": "2026-12-05T04:30:00-05:00",
+      "last_run_at": "2026-12-03T04:31:57.751136-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram:___ID___",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-03T04:30:10.558437-05:00",
-        "by": "herby-Virtual-Machine:2214541:90f039b4d0894bb5a38e1f5357bb1f76"
+        "at": "2026-12-04T04:30:11.499597-05:00",
+        "by": "herby-Virtual-Machine:2214541:45dcab27b22b4628baf92d8360ee7432"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T04:30:00-05:00",
-        "dispatched_at": "2026-12-03T04:30:06.567124-05:00",
+        "scheduled_at": "2026-12-04T04:30:00-05:00",
+        "dispatched_at": "2026-12-04T04:30:06.568568-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "c97c1c484b584af788361490acc4cb07"
+        "2f21529e99e046ecbdf76ee6d7c82ff2"
       ]
     },
     {
@@ -72,15 +72,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 135
+        "completed": 136
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-03T08:00:00-05:00",
-      "last_run_at": "2026-12-02T08:00:41.250902-05:00",
+      "next_run_at": "2026-12-04T08:00:00-05:00",
+      "last_run_at": "2026-12-03T08:00:42.446429-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T08:00:00-05:00",
-        "dispatched_at": "2026-12-02T08:00:06.567310-05:00",
+        "scheduled_at": "2026-12-03T08:00:00-05:00",
+        "dispatched_at": "2026-12-03T08:00:06.568626-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -172,15 +172,15 @@
       "schedule_display": "0 8,12,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 197
+        "completed": 200
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-15T19:55:41.454702-04:00",
-      "next_run_at": "2026-12-03T08:00:00-05:00",
-      "last_run_at": "2026-12-02T16:09:34.945971-05:00",
+      "next_run_at": "2026-12-04T08:00:00-05:00",
+      "last_run_at": "2026-12-03T16:07:25.920284-05:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 400: Provider returned error",
       "last_delivery_error": null,
@@ -195,19 +195,19 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
-      "failure_streak": 13,
+      "failure_streak": 16,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T16:00:00-05:00",
-        "dispatched_at": "2026-12-02T16:00:06.567128-05:00",
+        "scheduled_at": "2026-12-03T16:00:00-05:00",
+        "dispatched_at": "2026-12-03T16:00:06.566990-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-02T16:09:34.945971-05:00",
+        "at": "2026-12-03T16:07:25.920284-05:00",
         "detail": "RuntimeError: HTTP 400: Provider returned error"
       },
       "canonical_completions": [
-        "a2679dd170a24451b___ID___f6"
+        "58d6796f4ff040c2be3494f02518a9dc"
       ]
     },
     {
@@ -339,15 +339,15 @@
       "schedule_display": "0 */4 * * *",
       "repeat": {
         "times": null,
-        "completed": 453
+        "completed": 459
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T18:37:03.954111-04:00",
-      "next_run_at": "2026-12-03T08:00:00-05:00",
-      "last_run_at": "2026-12-03T04:00:19.582064-05:00",
+      "next_run_at": "2026-12-04T08:00:00-05:00",
+      "last_run_at": "2026-12-04T04:00:17.461596-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -364,8 +364,8 @@
       "workdir": "/home/herby/.hermes/scripts",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T04:00:00-05:00",
-        "dispatched_at": "2026-12-03T04:00:06.567154-05:00",
+        "scheduled_at": "2026-12-04T04:00:00-05:00",
+        "dispatched_at": "2026-12-04T04:00:06.567560-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -397,15 +397,15 @@
       "schedule_display": "0 9 * * 4",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-21T21:28:59.589284-04:00",
-      "next_run_at": "2026-12-03T09:00:00-05:00",
-      "last_run_at": "2026-11-26T09:02:37.105513-05:00",
+      "next_run_at": "2026-12-10T09:00:00-05:00",
+      "last_run_at": "2026-12-03T09:14:00.642959-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -424,7 +424,16 @@
         "delegation"
       ],
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
-      "fire_claim": null
+      "fire_claim": null,
+      "last_dispatch": {
+        "scheduled_at": "2026-12-03T09:00:00-05:00",
+        "dispatched_at": "2026-12-03T09:00:06.567176-05:00",
+        "lateness_seconds": 6.6,
+        "kind": "on_time"
+      },
+      "canonical_completions": [
+        "7d6f35311c4c4e71a93344e7bb9eb4ae"
+      ]
     },
     {
       "id": "cfa361617a98",
@@ -451,19 +460,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 65
+        "completed": 66
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-03T08:00:00-05:00",
-      "last_run_at": "2026-12-02T08:00:36.995507-05:00",
+      "next_run_at": "2026-12-04T08:00:00-05:00",
+      "last_run_at": "2026-12-03T08:00:44.963847-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-02T08:00:16-05:00] === LotSignal Daily Pipeline ===\n[2026-12-02T08:00:16-05:00] Generating draft...\n[2026-12-02T08:00:31-05:00] Draft generated: draft_20261202_080017\n[2026-12-02T08:00:31-05:00] Running compliance check...\n[2026-12-02T08:00:31-05:00] Compliance result: PASS\n[2026-12-02T08:00:31-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-03T08:00:17-05:00] === LotSignal Daily Pipeline ===\n[2026-12-03T08:00:17-05:00] Generating draft...\n[2026-12-03T08:00:34-05:00] Draft generated: draft_20261203_080017\n[2026-12-03T08:00:34-05:00] Running compliance check...\n[2026-12-03T08:00:35-05:00] Compliance result: PASS\n[2026-12-03T08:00:35-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 42,
+      "failure_streak": 43,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -476,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T08:00:00-05:00",
-        "dispatched_at": "2026-12-02T08:00:06.567310-05:00",
+        "scheduled_at": "2026-12-03T08:00:00-05:00",
+        "dispatched_at": "2026-12-03T08:00:06.568626-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-02T08:00:36.995507-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-02T08:00:16-05:00] === LotSignal Daily Pipeline ===\n[2026-12-02T08:00:16-05:00] Generating draft...\n[2026-12-02T08:00:31-05:00] Draft generated: draft_20261202_080017\n[2026-12-02T08:00:31-05:00] Running compliance check...\n[2026-12-02T08:00:31-05:00] Compliance result: PASS\n[2026-12-02T08:00:31-05:00] Sending approval notification..."
+        "at": "2026-12-03T08:00:44.963847-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-03T08:00:17-05:00] === LotSignal Daily Pipeline ===\n[2026-12-03T08:00:17-05:00] Generating draft...\n[2026-12-03T08:00:34-05:00] Draft generated: draft_20261203_080017\n[2026-12-03T08:00:34-05:00] Running compliance check...\n[2026-12-03T08:00:35-05:00] Compliance result: PASS\n[2026-12-03T08:00:35-05:00] Sending approval notification..."
       }
     },
     {
@@ -511,15 +520,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 68
+        "completed": 69
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-03T10:00:00-05:00",
-      "last_run_at": "2026-12-02T10:00:16.207087-05:00",
+      "next_run_at": "2026-12-04T10:00:00-05:00",
+      "last_run_at": "2026-12-03T10:00:15.981230-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -536,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T10:00:00-05:00",
-        "dispatched_at": "2026-12-02T10:00:06.567253-05:00",
+        "scheduled_at": "2026-12-03T10:00:00-05:00",
+        "dispatched_at": "2026-12-03T10:00:06.569188-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -567,15 +576,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 67
+        "completed": 68
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-03T12:30:00-05:00",
-      "last_run_at": "2026-12-02T12:30:16.004650-05:00",
+      "next_run_at": "2026-12-04T12:30:00-05:00",
+      "last_run_at": "2026-12-03T12:30:13.317151-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -592,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T12:30:00-05:00",
-        "dispatched_at": "2026-12-02T12:30:06.567819-05:00",
+        "scheduled_at": "2026-12-03T12:30:00-05:00",
+        "dispatched_at": "2026-12-03T12:30:06.567880-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -623,15 +632,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 67
+        "completed": 68
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-03T14:00:00-05:00",
-      "last_run_at": "2026-12-02T14:00:18.818667-05:00",
+      "next_run_at": "2026-12-04T14:00:00-05:00",
+      "last_run_at": "2026-12-03T14:00:14.848811-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -648,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T14:00:00-05:00",
-        "dispatched_at": "2026-12-02T14:00:06.567422-05:00",
+        "scheduled_at": "2026-12-03T14:00:00-05:00",
+        "dispatched_at": "2026-12-03T14:00:06.568044-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -679,15 +688,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 63
+        "completed": 64
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T10:43:30.605842-04:00",
-      "next_run_at": "2026-12-03T09:00:00-05:00",
-      "last_run_at": "2026-12-02T09:00:17.290584-05:00",
+      "next_run_at": "2026-12-04T09:00:00-05:00",
+      "last_run_at": "2026-12-03T09:00:14.640892-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -704,8 +713,8 @@
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T09:00:00-05:00",
-        "dispatched_at": "2026-12-02T09:00:06.567816-05:00",
+        "scheduled_at": "2026-12-03T09:00:00-05:00",
+        "dispatched_at": "2026-12-03T09:00:06.567176-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -735,15 +744,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 689
+        "completed": 701
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-06T21:26:33.721625-04:00",
-      "next_run_at": "2026-12-03T06:00:00-05:00",
-      "last_run_at": "2026-12-03T04:00:20.915347-05:00",
+      "next_run_at": "2026-12-04T06:00:00-05:00",
+      "last_run_at": "2026-12-04T04:00:15.478199-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -760,12 +769,12 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T04:00:00-05:00",
-        "dispatched_at": "2026-12-03T04:00:06.567154-05:00",
+        "scheduled_at": "2026-12-04T04:00:00-05:00",
+        "dispatched_at": "2026-12-04T04:00:06.567560-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
     }
   ],
-  "updated_at": "2026-12-03T04:30:10.559155-05:00"
+  "updated_at": "2026-12-04T04:30:11.500362-05:00"
 }

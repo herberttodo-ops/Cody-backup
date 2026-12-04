@@ -1,0 +1,53 @@
+Cronjob Response: optirfp-linkedin-daily
+(job_id: d0ba9894a668)
+-------------
+
+Headline: Stop recycling. Start winning.
+Topic: workflow
+Content library: 43 headlines, 12 templates
+Generated at: 2026-12-03T08:00:15.832201
+Thu Dec  3 08:00:15 AM EST 2026: Starting OptiRFP daily post v2.0 (expanded content)...
+Thu Dec  3 08:00:15 AM EST 2026: Generated headline: Stop recycling. Start winning.
+Thu Dec  3 08:00:15 AM EST 2026: Topic: workflow
+Thu Dec  3 08:00:15 AM EST 2026: Using expanded content library v2.0
+Thu Dec  3 08:00:15 AM EST 2026: Generating image with compositor...
+Thu Dec  3 08:00:30 AM EST 2026: Image generated: /home/herby/.hermes/generated_images/optirfp_workflow____ID___.png
+Thu Dec  3 08:00:30 AM EST 2026: Uploading to Drive...
+Thu Dec  3 08:00:34 AM EST 2026: Drive URL: https://drive.google.com/uc?export=view&id=1iPyN8R0BIulCOcLfLFiZ6ZfBWjBC95wH
+Thu Dec  3 08:00:34 AM EST 2026: Posting to LinkedIn...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b1167f450865cf057387a90\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Stop recycling. Start winning.\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your advantage.\\n\\nMirror their terminology. Reflect their priorities. Use their language like it was your first.\\n\\nThe closer you match their mental model, the easier you are to select.\\n\\n#RFPResponse #SalesTips #WinningProposals #B2BSales #GovCon\",\"channelId\":\"6a7f74bcb2d9d577437af9a4\",\"channelService\":\"linkedin\",\"dueAt\":\"2026-12-03T18:09:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-03T13:00:35.452Z\",\"updatedAt\":\"2026-12-03T13:00:36.872Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1iPyN8R0BIulCOcLfLFiZ6ZfBWjBC95wH\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1iPyN8R0BIulCOcLfLFiZ6ZfBWjBC95wH\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Stop recycling. Start winning.\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"LinkedInPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[281,293],\"text\":\"#RFPResponse\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#SalesTips\",\"indices\":[294,304],\"text\":\"#SalesTips\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=SalesTips\"},{\"type\":\"hashtag\",\"content\":\"#WinningProposals\",\"indices\":[305,322],\"text\":\"#WinningProposals\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=WinningProposals\"},{\"type\":\"hashtag\",\"content\":\"#B2BSales\",\"indices\":[323,332],\"text\":\"#B2BSales\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=B2BSales\"},{\"type\":\"hashtag\",\"content\":\"#GovCon\",\"indices\":[333,340],\"text\":\"#GovCon\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=GovCon\"}],\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":147,\"resetSeconds\":523},{\"remaining\":580,\"resetSeconds\":59022},{\"remaining\":992,\"resetSeconds\":862050}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Thu Dec  3 08:00:37 AM EST 2026: Posting to Facebook...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b1167f550865cf057387b26\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Stop recycling. Start winning.\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your advantage.\\n\\nMirror their terminology. Reflect their priorities. Use their language like it was your first.\\n\\nThe closer you match their mental model, the easier you are to select.\\n\\n#RFPResponse #SalesTips #WinningProposals #B2BSales #GovCon\",\"channelId\":\"6a7f7476b2d9d577437af67f\",\"channelService\":\"facebook\",\"dueAt\":\"2026-12-03T13:14:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-03T13:00:37.319Z\",\"updatedAt\":\"2026-12-03T13:00:37.361Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1iPyN8R0BIulCOcLfLFiZ6ZfBWjBC95wH\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1iPyN8R0BIulCOcLfLFiZ6ZfBWjBC95wH\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Stop recycling. Start winning.\\n\\nPeople trust what looks familiar. It's cognitive bias, and it's your\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"FacebookPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[281,293],\"text\":\"#RFPResponse\",\"url\":\"https://www.facebook.com/hashtag/RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#SalesTips\",\"indices\":[294,304],\"text\":\"#SalesTips\",\"url\":\"https://www.facebook.com/hashtag/SalesTips\"},{\"type\":\"hashtag\",\"content\":\"#WinningProposals\",\"indices\":[305,322],\"text\":\"#WinningProposals\",\"url\":\"https://www.facebook.com/hashtag/WinningProposals\"},{\"type\":\"hashtag\",\"content\":\"#B2BSales\",\"indices\":[323,332],\"text\":\"#B2BSales\",\"url\":\"https://www.facebook.com/hashtag/B2BSales\"},{\"type\":\"hashtag\",\"content\":\"#GovCon\",\"indices\":[333,340],\"text\":\"#GovCon\",\"url\":\"https://www.facebook.com/hashtag/GovCon\"}],\"title\":null,\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":146,\"resetSeconds\":521},{\"remaining\":579,\"resetSeconds\":59020},{\"remaining\":991,\"resetSeconds\":862047}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Thu Dec  3 08:00:37 AM EST 2026: DONE - Posted with expanded content variety
+
+To stop or manage this job, send me a new message (e.g. "stop reminder optirfp-linkedin-daily").
