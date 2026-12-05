@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-05T04:30:00-05:00",
-      "last_run_at": "2026-12-03T04:31:57.751136-05:00",
+      "next_run_at": "2026-12-06T04:30:00-05:00",
+      "last_run_at": "2026-12-04T04:32:49.318927-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram:___ID___",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-04T04:30:11.499597-05:00",
-        "by": "herby-Virtual-Machine:2214541:45dcab27b22b4628baf92d8360ee7432"
+        "at": "2026-12-05T04:30:11.068386-05:00",
+        "by": "herby-Virtual-Machine:2214541:0dcdcb46987444eeb585cf222b3e2d00"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T04:30:00-05:00",
-        "dispatched_at": "2026-12-04T04:30:06.568568-05:00",
+        "scheduled_at": "2026-12-05T04:30:00-05:00",
+        "dispatched_at": "2026-12-05T04:30:06.567232-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "2f21529e99e046ecbdf76ee6d7c82ff2"
+        "1e874edef93e494da57804b46d6a4401"
       ]
     },
     {
@@ -72,15 +72,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 136
+        "completed": 137
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-04T08:00:00-05:00",
-      "last_run_at": "2026-12-03T08:00:42.446429-05:00",
+      "next_run_at": "2026-12-05T08:00:00-05:00",
+      "last_run_at": "2026-12-04T08:01:04.380818-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "telegram",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T08:00:00-05:00",
-        "dispatched_at": "2026-12-03T08:00:06.568626-05:00",
+        "scheduled_at": "2026-12-04T08:00:00-05:00",
+        "dispatched_at": "2026-12-04T08:00:06.567816-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -172,17 +172,17 @@
       "schedule_display": "0 8,12,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 200
+        "completed": 203
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-15T19:55:41.454702-04:00",
-      "next_run_at": "2026-12-04T08:00:00-05:00",
-      "last_run_at": "2026-12-03T16:07:25.920284-05:00",
+      "next_run_at": "2026-12-05T08:00:00-05:00",
+      "last_run_at": "2026-12-04T16:07:35.890881-05:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Provider returned error",
+      "last_error": "**Slot:** 2026-12-04 20:00:00 ET\n**Arm:** E\n**Title:** Pazuzu: Mesopotamia Witnesses Describe What Walked Out\n**Words:** 126\n**Status:** FAILED\n\n**Error:** Duration gate exceeded. TTS narration 54.57s, Whisper ends at 58.24s, total duration computed as 62s > 58s max. Pipeline raised ValueError and aborted.\n\n**Retry:** Refused — slot already logged with status `failed` in `data/arm_log.json`. No duplicate run allowed.\n\n**What to do:** The story `pazuzu_E_20261204` needs to be regenerated shorter (under ~115 words) or the TTS pacing needs adjustment. The arm_log entry at key \"2026-12-04 20:00:00\" is stuck as failed unless manually cleared or the schedule is refilled with a replacement story.",
       "last_delivery_error": null,
       "deliver": "origin",
       "origin": {
@@ -195,19 +195,19 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
-      "failure_streak": 16,
+      "failure_streak": 19,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T16:00:00-05:00",
-        "dispatched_at": "2026-12-03T16:00:06.566990-05:00",
+        "scheduled_at": "2026-12-04T16:00:00-05:00",
+        "dispatched_at": "2026-12-04T16:00:06.568706-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-03T16:07:25.920284-05:00",
-        "detail": "RuntimeError: HTTP 400: Provider returned error"
+        "at": "2026-12-04T16:07:35.890881-05:00",
+        "detail": "**Slot:** 2026-12-04 20:00:00 ET\n**Arm:** E\n**Title:** Pazuzu: Mesopotamia Witnesses Describe What Walked Out\n**Words:** 126\n**Status:** FAILED\n\n**Error:** Duration gate exceeded. TTS narration 54.57s, Whisper ends at 58.24s, total duration computed as 62s > 58s max. Pipeline raised ValueError and aborted.\n\n**Retry:** Refused — slot already logged with status `failed` in `data/arm_log.json`. No duplicate run allowed.\n\n**What to do:** The story `pazuzu_E_20261204` needs to be regenerated shorter (under ~115 words) or the TTS pacing needs adjustment. The arm_log entry at key \"2026-12-04 20:00:00\" is stuck as failed unless manually cleared or the schedule is refilled with a replacement story."
       },
       "canonical_completions": [
-        "58d6796f4ff040c2be3494f02518a9dc"
+        "7b5fd4ae5a0245bb83078f3daa709a86"
       ]
     },
     {
@@ -339,15 +339,15 @@
       "schedule_display": "0 */4 * * *",
       "repeat": {
         "times": null,
-        "completed": 459
+        "completed": 465
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T18:37:03.954111-04:00",
-      "next_run_at": "2026-12-04T08:00:00-05:00",
-      "last_run_at": "2026-12-04T04:00:17.461596-05:00",
+      "next_run_at": "2026-12-05T08:00:00-05:00",
+      "last_run_at": "2026-12-05T04:00:16.062965-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -364,8 +364,8 @@
       "workdir": "/home/herby/.hermes/scripts",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T04:00:00-05:00",
-        "dispatched_at": "2026-12-04T04:00:06.567560-05:00",
+        "scheduled_at": "2026-12-05T04:00:00-05:00",
+        "dispatched_at": "2026-12-05T04:00:06.567749-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -460,19 +460,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 66
+        "completed": 67
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-04T08:00:00-05:00",
-      "last_run_at": "2026-12-03T08:00:44.963847-05:00",
+      "next_run_at": "2026-12-05T08:00:00-05:00",
+      "last_run_at": "2026-12-04T08:00:45.979336-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-03T08:00:17-05:00] === LotSignal Daily Pipeline ===\n[2026-12-03T08:00:17-05:00] Generating draft...\n[2026-12-03T08:00:34-05:00] Draft generated: draft_20261203_080017\n[2026-12-03T08:00:34-05:00] Running compliance check...\n[2026-12-03T08:00:35-05:00] Compliance result: PASS\n[2026-12-03T08:00:35-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-04T08:00:16-05:00] === LotSignal Daily Pipeline ===\n[2026-12-04T08:00:16-05:00] Generating draft...\n[2026-12-04T08:00:36-05:00] Draft generated: draft_20261204_080017\n[2026-12-04T08:00:36-05:00] Running compliance check...\n[2026-12-04T08:00:36-05:00] Compliance result: PASS\n[2026-12-04T08:00:36-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 43,
+      "failure_streak": 44,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -485,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T08:00:00-05:00",
-        "dispatched_at": "2026-12-03T08:00:06.568626-05:00",
+        "scheduled_at": "2026-12-04T08:00:00-05:00",
+        "dispatched_at": "2026-12-04T08:00:06.567816-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-03T08:00:44.963847-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-03T08:00:17-05:00] === LotSignal Daily Pipeline ===\n[2026-12-03T08:00:17-05:00] Generating draft...\n[2026-12-03T08:00:34-05:00] Draft generated: draft_20261203_080017\n[2026-12-03T08:00:34-05:00] Running compliance check...\n[2026-12-03T08:00:35-05:00] Compliance result: PASS\n[2026-12-03T08:00:35-05:00] Sending approval notification..."
+        "at": "2026-12-04T08:00:45.979336-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-04T08:00:16-05:00] === LotSignal Daily Pipeline ===\n[2026-12-04T08:00:16-05:00] Generating draft...\n[2026-12-04T08:00:36-05:00] Draft generated: draft_20261204_080017\n[2026-12-04T08:00:36-05:00] Running compliance check...\n[2026-12-04T08:00:36-05:00] Compliance result: PASS\n[2026-12-04T08:00:36-05:00] Sending approval notification..."
       }
     },
     {
@@ -520,15 +520,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 69
+        "completed": 70
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-04T10:00:00-05:00",
-      "last_run_at": "2026-12-03T10:00:15.981230-05:00",
+      "next_run_at": "2026-12-05T10:00:00-05:00",
+      "last_run_at": "2026-12-04T10:00:14.634084-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -545,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T10:00:00-05:00",
-        "dispatched_at": "2026-12-03T10:00:06.569188-05:00",
+        "scheduled_at": "2026-12-04T10:00:00-05:00",
+        "dispatched_at": "2026-12-04T10:00:06.567402-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -576,15 +576,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 68
+        "completed": 69
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-04T12:30:00-05:00",
-      "last_run_at": "2026-12-03T12:30:13.317151-05:00",
+      "next_run_at": "2026-12-05T12:30:00-05:00",
+      "last_run_at": "2026-12-04T12:30:14.757855-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -601,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T12:30:00-05:00",
-        "dispatched_at": "2026-12-03T12:30:06.567880-05:00",
+        "scheduled_at": "2026-12-04T12:30:00-05:00",
+        "dispatched_at": "2026-12-04T12:30:06.568200-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -632,15 +632,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 68
+        "completed": 69
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-04T14:00:00-05:00",
-      "last_run_at": "2026-12-03T14:00:14.848811-05:00",
+      "next_run_at": "2026-12-05T14:00:00-05:00",
+      "last_run_at": "2026-12-04T14:00:16.505039-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -657,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T14:00:00-05:00",
-        "dispatched_at": "2026-12-03T14:00:06.568044-05:00",
+        "scheduled_at": "2026-12-04T14:00:00-05:00",
+        "dispatched_at": "2026-12-04T14:00:06.567223-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -688,15 +688,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 64
+        "completed": 65
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T10:43:30.605842-04:00",
-      "next_run_at": "2026-12-04T09:00:00-05:00",
-      "last_run_at": "2026-12-03T09:00:14.640892-05:00",
+      "next_run_at": "2026-12-05T09:00:00-05:00",
+      "last_run_at": "2026-12-04T09:00:15.455188-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -713,8 +713,8 @@
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T09:00:00-05:00",
-        "dispatched_at": "2026-12-03T09:00:06.567176-05:00",
+        "scheduled_at": "2026-12-04T09:00:00-05:00",
+        "dispatched_at": "2026-12-04T09:00:06.568525-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -744,15 +744,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 701
+        "completed": 713
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-06T21:26:33.721625-04:00",
-      "next_run_at": "2026-12-04T06:00:00-05:00",
-      "last_run_at": "2026-12-04T04:00:15.478199-05:00",
+      "next_run_at": "2026-12-05T06:00:00-05:00",
+      "last_run_at": "2026-12-05T04:00:15.354140-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -769,12 +769,16 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T04:00:00-05:00",
-        "dispatched_at": "2026-12-04T04:00:06.567560-05:00",
+        "scheduled_at": "2026-12-05T04:00:00-05:00",
+        "dispatched_at": "2026-12-05T04:00:06.567749-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
+      },
+      "last_failure": {
+        "at": "2026-12-04T22:00:14.404132-05:00",
+        "detail": "Script exited with code 1\nstdout:\n=== Tales Untold Watchdog 2026-12-04 22:00 ET ===\n  Videos produced today: 2\n    FINAL_chesapeake_bay_serpent_H_20261204.mp4 @ 08:10 ET\n    FINAL_yowie_C_20261204.mp4 @ 12:05 ET\n  Pipeline failures detected: ['pipeline_20261204_160044.log', 'pipeline_20261204_080410.log']\n  Slot 18:00 ET — Buffer confirmed OK (pipeline_20261204_080410.log)\n  Slot 19:00 ET — Buffer confirmed OK (pipeline_20261204_120053.log)\n[ALERT] Tales Untold Watchdog: 2026-12-04 — 1 missed/disputed slot(s):\n  • Slot 20:00 ET — Buffer schedule FAILED (pipeline_20261204_160044.log)\n\nPipeline failures today: pipeline_20261204_160044.log, pipeline_20261204_080410.log"
       }
     }
   ],
-  "updated_at": "2026-12-04T04:30:11.500362-05:00"
+  "updated_at": "2026-12-05T04:30:11.069112-05:00"
 }

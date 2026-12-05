@@ -1,0 +1,53 @@
+Cronjob Response: optirfp-linkedin-daily
+(job_id: d0ba9894a668)
+-------------
+
+Headline: Your process is the product
+Topic: workflow
+Content library: 43 headlines, 12 templates
+Generated at: 2026-12-04T08:00:12.303303
+Fri Dec  4 08:00:12 AM EST 2026: Starting OptiRFP daily post v2.0 (expanded content)...
+Fri Dec  4 08:00:12 AM EST 2026: Generated headline: Your process is the product
+Fri Dec  4 08:00:12 AM EST 2026: Topic: workflow
+Fri Dec  4 08:00:12 AM EST 2026: Using expanded content library v2.0
+Fri Dec  4 08:00:12 AM EST 2026: Generating image with compositor...
+Fri Dec  4 08:00:25 AM EST 2026: Image generated: /home/herby/.hermes/generated_images/optirfp_workflow____ID___.png
+Fri Dec  4 08:00:25 AM EST 2026: Uploading to Drive...
+Fri Dec  4 08:00:29 AM EST 2026: Drive URL: https://drive.google.com/uc?export=view&id=1GPz5975MNhK3rnIfYPX0J2l7G1Y_D-2D
+Fri Dec  4 08:00:29 AM EST 2026: Posting to LinkedIn...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b12b97452f78f3bb21ed920\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Your process is the product\\n\\n#RFP evaluators have seen it all. Generic claims, recycled language, obvious templates.\\n\\nThe winners? They prove every claim. Specific metrics. Real outcomes. Names you can verify.\\n\\nStand out by standing up to scrutiny.\\n\\n#RFPWriting #BusinessDevelopment #SalesProcess #ProposalTips #B2B\",\"channelId\":\"6a7f74bcb2d9d577437af9a4\",\"channelService\":\"linkedin\",\"dueAt\":\"2026-12-04T19:59:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-04T13:00:34.218Z\",\"updatedAt\":\"2026-12-04T13:00:36.743Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1GPz5975MNhK3rnIfYPX0J2l7G1Y_D-2D\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1GPz5975MNhK3rnIfYPX0J2l7G1Y_D-2D\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Your process is the product\\n\\n#RFP evaluators have seen it all. Generic claims, recycled language, ob\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"LinkedInPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFP\",\"indices\":[29,33],\"text\":\"#RFP\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFP\"},{\"type\":\"hashtag\",\"content\":\"#RFPWriting\",\"indices\":[250,261],\"text\":\"#RFPWriting\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFPWriting\"},{\"type\":\"hashtag\",\"content\":\"#BusinessDevelopment\",\"indices\":[262,282],\"text\":\"#BusinessDevelopment\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=BusinessDevelopment\"},{\"type\":\"hashtag\",\"content\":\"#SalesProcess\",\"indices\":[283,296],\"text\":\"#SalesProcess\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=SalesProcess\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[297,310],\"text\":\"#ProposalTips\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=ProposalTips\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[311,315],\"text\":\"#B2B\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=B2B\"}],\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":147,\"resetSeconds\":531},{\"remaining\":575,\"resetSeconds\":59048},{\"remaining\":925,\"resetSeconds\":775655}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Fri Dec  4 08:00:37 AM EST 2026: Posting to Facebook...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b12b988c8db71093f729050\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Your process is the product\\n\\n#RFP evaluators have seen it all. Generic claims, recycled language, obvious templates.\\n\\nThe winners? They prove every claim. Specific metrics. Real outcomes. Names you can verify.\\n\\nStand out by standing up to scrutiny.\\n\\n#RFPWriting #BusinessDevelopment #SalesProcess #ProposalTips #B2B\",\"channelId\":\"6a7f7476b2d9d577437af67f\",\"channelService\":\"facebook\",\"dueAt\":\"2026-12-04T13:39:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-04T13:00:54.665Z\",\"updatedAt\":\"2026-12-04T13:00:57.343Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1GPz5975MNhK3rnIfYPX0J2l7G1Y_D-2D\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1GPz5975MNhK3rnIfYPX0J2l7G1Y_D-2D\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Your process is the product\\n\\n#RFP evaluators have seen it all. Generic claims, recycled language, ob\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"FacebookPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFP\",\"indices\":[29,33],\"text\":\"#RFP\",\"url\":\"https://www.facebook.com/hashtag/RFP\"},{\"type\":\"hashtag\",\"content\":\"#RFPWriting\",\"indices\":[250,261],\"text\":\"#RFPWriting\",\"url\":\"https://www.facebook.com/hashtag/RFPWriting\"},{\"type\":\"hashtag\",\"content\":\"#BusinessDevelopment\",\"indices\":[262,282],\"text\":\"#BusinessDevelopment\",\"url\":\"https://www.facebook.com/hashtag/BusinessDevelopment\"},{\"type\":\"hashtag\",\"content\":\"#SalesProcess\",\"indices\":[283,296],\"text\":\"#SalesProcess\",\"url\":\"https://www.facebook.com/hashtag/SalesProcess\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[297,310],\"text\":\"#ProposalTips\",\"url\":\"https://www.facebook.com/hashtag/ProposalTips\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[311,315],\"text\":\"#B2B\",\"url\":\"https://www.facebook.com/hashtag/B2B\"}],\"title\":null,\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":146,\"resetSeconds\":522},{\"remaining\":574,\"resetSeconds\":59040},{\"remaining\":924,\"resetSeconds\":775646}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Fri Dec  4 08:01:00 AM EST 2026: DONE - Posted with expanded content variety
+
+To stop or manage this job, send me a new message (e.g. "stop reminder optirfp-linkedin-daily").
