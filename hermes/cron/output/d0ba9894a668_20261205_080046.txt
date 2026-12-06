@@ -1,0 +1,53 @@
+Cronjob Response: optirfp-linkedin-daily
+(job_id: d0ba9894a668)
+-------------
+
+Headline: Remove three buzzwords today
+Topic: specificity
+Content library: 43 headlines, 12 templates
+Generated at: 2026-12-05T08:00:12.244594
+Sat Dec  5 08:00:12 AM EST 2026: Starting OptiRFP daily post v2.0 (expanded content)...
+Sat Dec  5 08:00:12 AM EST 2026: Generated headline: Remove three buzzwords today
+Sat Dec  5 08:00:12 AM EST 2026: Topic: specificity
+Sat Dec  5 08:00:12 AM EST 2026: Using expanded content library v2.0
+Sat Dec  5 08:00:12 AM EST 2026: Generating image with compositor...
+Sat Dec  5 08:00:29 AM EST 2026: Image generated: /home/herby/.hermes/generated_images/optirfp_specificity____ID___.png
+Sat Dec  5 08:00:29 AM EST 2026: Uploading to Drive...
+Sat Dec  5 08:00:33 AM EST 2026: Drive URL: https://drive.google.com/uc?export=view&id=12_5X45ErcpDVjHJ1NO4n6VqfcK9yG_z_
+Sat Dec  5 08:00:33 AM EST 2026: Posting to LinkedIn...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b140af4a0f36ef161da6df0\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Remove three buzzwords today\\n\\nMost RFP responses bury the value under features.\\n\\nFlip it. Lead with outcomes. Lead with proof. Lead with the transformation they actually care about.\\n\\nThe 'so what' is what wins.\\n\\n#RFPWriting #BusinessDevelopment #SalesProcess #ProposalTips #B2B\",\"channelId\":\"6a7f74bcb2d9d577437af9a4\",\"channelService\":\"linkedin\",\"dueAt\":\"2026-12-05T13:41:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-05T13:00:35.117Z\",\"updatedAt\":\"2026-12-05T13:00:37.016Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=12_5X45ErcpDVjHJ1NO4n6VqfcK9yG_z_\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=12_5X45ErcpDVjHJ1NO4n6VqfcK9yG_z_\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Remove three buzzwords today\\n\\nMost RFP responses bury the value under features.\\n\\nFlip it. Lead with \",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"LinkedInPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPWriting\",\"indices\":[212,223],\"text\":\"#RFPWriting\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFPWriting\"},{\"type\":\"hashtag\",\"content\":\"#BusinessDevelopment\",\"indices\":[224,244],\"text\":\"#BusinessDevelopment\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=BusinessDevelopment\"},{\"type\":\"hashtag\",\"content\":\"#SalesProcess\",\"indices\":[245,258],\"text\":\"#SalesProcess\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=SalesProcess\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[259,272],\"text\":\"#ProposalTips\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=ProposalTips\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[273,277],\"text\":\"#B2B\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=B2B\"}],\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":147,\"resetSeconds\":520},{\"remaining\":580,\"resetSeconds\":60824},{\"remaining\":863,\"resetSeconds\":689251}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sat Dec  5 08:00:37 AM EST 2026: Posting to Facebook...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b140afad6128a66aca52499\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Remove three buzzwords today\\n\\nMost RFP responses bury the value under features.\\n\\nFlip it. Lead with outcomes. Lead with proof. Lead with the transformation they actually care about.\\n\\nThe 'so what' is what wins.\\n\\n#RFPWriting #BusinessDevelopment #SalesProcess #ProposalTips #B2B\",\"channelId\":\"6a7f7476b2d9d577437af67f\",\"channelService\":\"facebook\",\"dueAt\":\"2026-12-06T03:32:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-05T13:00:41.885Z\",\"updatedAt\":\"2026-12-05T13:00:42.758Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=12_5X45ErcpDVjHJ1NO4n6VqfcK9yG_z_\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=12_5X45ErcpDVjHJ1NO4n6VqfcK9yG_z_\",\"image\":{\"width\":2560,\"height\":1440,\"altText\":\"Remove three buzzwords today\\n\\nMost RFP responses bury the value under features.\\n\\nFlip it. Lead with \",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"FacebookPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPWriting\",\"indices\":[212,223],\"text\":\"#RFPWriting\",\"url\":\"https://www.facebook.com/hashtag/RFPWriting\"},{\"type\":\"hashtag\",\"content\":\"#BusinessDevelopment\",\"indices\":[224,244],\"text\":\"#BusinessDevelopment\",\"url\":\"https://www.facebook.com/hashtag/BusinessDevelopment\"},{\"type\":\"hashtag\",\"content\":\"#SalesProcess\",\"indices\":[245,258],\"text\":\"#SalesProcess\",\"url\":\"https://www.facebook.com/hashtag/SalesProcess\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[259,272],\"text\":\"#ProposalTips\",\"url\":\"https://www.facebook.com/hashtag/ProposalTips\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[273,277],\"text\":\"#B2B\",\"url\":\"https://www.facebook.com/hashtag/B2B\"}],\"title\":null,\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":146,\"resetSeconds\":516},{\"remaining\":579,\"resetSeconds\":60820},{\"remaining\":862,\"resetSeconds\":689246}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sat Dec  5 08:00:44 AM EST 2026: DONE - Posted with expanded content variety
+
+To stop or manage this job, send me a new message (e.g. "stop reminder optirfp-linkedin-daily").

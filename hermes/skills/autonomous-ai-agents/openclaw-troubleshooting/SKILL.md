@@ -43,6 +43,8 @@ openclaw doctor --fix
 
 **Symptom:** Error on startup: `"Node.js >=22.22.3 <23, >=24.15.0 <25, or >=25.9.0 is required"`
 
+**Also check:** if the error is `DisposableStack is not defined` the Node version is in range but too old; v22.x lacked it even at 22.23.2, so install Node v26 instead (see `references/disposablestack-error.md`).
+
 **Fix without sudo (local install):**
 ```bash
 # Download and extract newer Node locally
@@ -271,6 +273,10 @@ curl -s -H "Cache-Control: no-cache" http://localhost:18789/ > /dev/null
 ```
 
 ---
+
+## Gateway Down After a Hermes Update or Gateway Restart
+
+A failed systemd unit can sit down for days with nothing alerting. When the user says Herby/OpenClaw "is not responding": `curl -s localhost:18789/health`, `ss -tlnp | grep 18789`, `systemctl --user status openclaw-gateway`, then clear stale locks (`openclaw gateway recover-lock`) and restart the unit. Do not run a second foreground `openclaw gateway` alongside systemd (two owners fight over the state dir). Confirm with `openclaw channels status --probe` after ~60s. OpenClaw heartbeat behavior is governed by `~/.openclaw/workspace/HEARTBEAT.md` and the heartbeat section of `AGENTS.md`, not `openclaw.json`; `openclaw system heartbeat last` shows whether the last run was silent.
 
 ## Gateway Boot Time Expectation
 

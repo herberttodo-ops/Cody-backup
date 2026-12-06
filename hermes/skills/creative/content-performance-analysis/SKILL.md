@@ -69,6 +69,11 @@ verification plan.
 
 ## Pitfalls
 
+0. Strategy requests need live data first: scrape own shorts, pull owner analytics (traffic sources, search terms,
+   per-video retention), and benchmark competitors of comparable size. See
+   `references/youtube-live-data-playbook.md`. State plainly when a benchmark is thin (big channels are format
+   references only) and correct earlier claims when new data contradicts them.
+
 1. Scraping only /videos misses /shorts — always check both feeds
 2. Ignoring subscriber context — ratio matters more than raw count
 3. Small sample bias — require 5+ videos per category before calling trend

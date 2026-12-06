@@ -31,6 +31,23 @@ algorithm" with zero view data; the post-fix cohort was actually worse than base
   insightTrafficSourceDetail over a long range; the shorter Sep-Oct range worked and gave search terms).
 - Pull the same metric set for every query you intend to join; a different metric list per file broke a join.
 
+## Traffic-source and demand checks (verified Dec 2026)
+- Run `insightTrafficSourceType` first (metrics views,estimatedMinutesWatched only; adding averageViewDuration or
+  subscribersLost returned 400). If YT_SEARCH outweighs SHORTS, the Shorts feed is not distributing the channel and
+  titles/entity names are the lever, not posting volume.
+- Search terms: `dimensions insightTrafficSourceDetail`, `filters insightTrafficSourceType==YT_SEARCH`, `sort -views`,
+  a ~3-4 week window. Terms are entity names, so entity choice and title wording drive reach.
+- Per-video table: `dimensions video`, `sort -views`, `maxResults 200`, metrics views,averageViewDuration,
+  averageViewPercentage,subscribersGained. Join to the project's arm/cohort log by title.
+- Rank candidate topics by DEMAND = median views of `yt-dlp --flat-playlist -J "ytsearch10:<topic> explained"`
+  (separates 1M from 0). YouTube autocomplete counts do NOT work: every common name returns 10 matches, so all
+  scores tie. Zero demand is often a search miss (odd spelling), so sanity-check before dropping a topic.
+- Compare channel health by MONTH medians and weekly medians, but read young videos cautiously (views still
+  accumulating). Studio mobile video-detail screenshots give views/avg % viewed only; the stayed-to-watch card is a
+  different screen, so say which one you received.
+- Docs in the vault can describe a different channel or be unsourced (a plan cited 198 long-form videos on a
+  channel whose Videos tab was empty). Reconcile every vault number against a live scrape before reusing it.
+
 ## Analysis checks that paid off
 1. Monthly views by day: reveals bursts vs sustained growth (batch of 61 videos = one month of views, then nothing).
 2. Cohort retention (median avg view %, avg view duration, subs per 1k views) by upload period.
