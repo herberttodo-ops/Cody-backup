@@ -1,0 +1,53 @@
+Cronjob Response: optirfp-linkedin-daily
+(job_id: d0ba9894a668)
+-------------
+
+Headline: Find three claims needing proof
+Topic: winning
+Content library: 43 headlines, 12 templates
+Generated at: 2026-12-06T08:00:13.567694
+Sun Dec  6 08:00:13 AM EST 2026: Starting OptiRFP daily post v2.0 (expanded content)...
+Sun Dec  6 08:00:13 AM EST 2026: Generated headline: Find three claims needing proof
+Sun Dec  6 08:00:13 AM EST 2026: Topic: winning
+Sun Dec  6 08:00:13 AM EST 2026: Using expanded content library v2.0
+Sun Dec  6 08:00:13 AM EST 2026: Generating image with compositor...
+Sun Dec  6 08:00:29 AM EST 2026: Image generated: /home/herby/.hermes/generated_images/optirfp_winning____ID___.png
+Sun Dec  6 08:00:29 AM EST 2026: Uploading to Drive...
+Sun Dec  6 08:00:32 AM EST 2026: Drive URL: https://drive.google.com/uc?export=view&id=1U0ugajAvyWqTQcOXNoGURAou-qHTQTZj
+Sun Dec  6 08:00:32 AM EST 2026: Posting to LinkedIn...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b155c73b4760ec00e7e4c97\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Find three claims needing proof\\n\\nEvery hedging phrase weakens your position.\\n\\n'May help' \u2192 'Reduces'\\n'Can potentially' \u2192 'Delivers'\\n'We believe' \u2192 'Proven by'\\n\\nConfidence builds credibility. Tentativeness telegraphs uncertainty.\\n\\n#RFPResponse #GovTech #B2B #SalesStrategy #ProposalTips\",\"channelId\":\"6a7f74bcb2d9d577437af9a4\",\"channelService\":\"linkedin\",\"dueAt\":\"2026-12-07T03:49:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-06T13:00:33.922Z\",\"updatedAt\":\"2026-12-06T13:00:35.274Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1U0ugajAvyWqTQcOXNoGURAou-qHTQTZj\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1U0ugajAvyWqTQcOXNoGURAou-qHTQTZj\",\"image\":{\"width\":2048,\"height\":2048,\"altText\":\"Find three claims needing proof\\n\\nEvery hedging phrase weakens your position.\\n\\n'May help' \u2192 'Reduces'\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"LinkedInPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[230,242],\"text\":\"#RFPResponse\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#GovTech\",\"indices\":[243,251],\"text\":\"#GovTech\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=GovTech\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[252,256],\"text\":\"#B2B\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=B2B\"},{\"type\":\"hashtag\",\"content\":\"#SalesStrategy\",\"indices\":[257,271],\"text\":\"#SalesStrategy\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=SalesStrategy\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[272,285],\"text\":\"#ProposalTips\",\"url\":\"https://www.linkedin.com/feed/hashtag/?keywords=ProposalTips\"}],\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":147,\"resetSeconds\":529},{\"remaining\":579,\"resetSeconds\":60839},{\"remaining\":800,\"resetSeconds\":602852}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sun Dec  6 08:00:35 AM EST 2026: Posting to Facebook...
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6b155c748f3fff7d72f3b331\",\"allowedActions\":[\"publishPostNow\",\"updatePost\",\"movePostToDraft\",\"publishPostNext\",\"updatePostSchedule\",\"updatePostTags\",\"addPostNote\",\"duplicatePost\",\"deletePost\",\"updateShopGridLink\",\"createPostRecurrence\"],\"status\":\"scheduled\",\"text\":\"Find three claims needing proof\\n\\nEvery hedging phrase weakens your position.\\n\\n'May help' \u2192 'Reduces'\\n'Can potentially' \u2192 'Delivers'\\n'We believe' \u2192 'Proven by'\\n\\nConfidence builds credibility. Tentativeness telegraphs uncertainty.\\n\\n#RFPResponse #GovTech #B2B #SalesStrategy #ProposalTips\",\"channelId\":\"6a7f7476b2d9d577437af67f\",\"channelService\":\"facebook\",\"dueAt\":\"2026-12-06T14:10:00.000Z\",\"sentAt\":null,\"schedulingType\":\"automatic\",\"shareMode\":\"addToQueue\",\"sharedNow\":false,\"isCustomScheduled\":false,\"createdAt\":\"2026-12-06T13:00:36.169Z\",\"updatedAt\":\"2026-12-06T13:00:36.198Z\",\"tags\":[],\"assets\":[{\"__typename\":\"ImageAsset\",\"id\":null,\"type\":\"image\",\"mimeType\":\"image/png\",\"source\":\"https://drive.google.com/uc?export=view&id=1U0ugajAvyWqTQcOXNoGURAou-qHTQTZj\",\"thumbnail\":\"https://drive.google.com/uc?export=view&id=1U0ugajAvyWqTQcOXNoGURAou-qHTQTZj\",\"image\":{\"width\":2048,\"height\":2048,\"altText\":\"Find three claims needing proof\\n\\nEvery hedging phrase weakens your position.\\n\\n'May help' \u2192 'Reduces'\",\"isAnimated\":false,\"animatedThumbnail\":null,\"userTags\":null}}],\"error\":null,\"metadata\":{\"__typename\":\"FacebookPostMetadata\",\"type\":\"post\",\"annotations\":[{\"type\":\"hashtag\",\"content\":\"#RFPResponse\",\"indices\":[230,242],\"text\":\"#RFPResponse\",\"url\":\"https://www.facebook.com/hashtag/RFPResponse\"},{\"type\":\"hashtag\",\"content\":\"#GovTech\",\"indices\":[243,251],\"text\":\"#GovTech\",\"url\":\"https://www.facebook.com/hashtag/GovTech\"},{\"type\":\"hashtag\",\"content\":\"#B2B\",\"indices\":[252,256],\"text\":\"#B2B\",\"url\":\"https://www.facebook.com/hashtag/B2B\"},{\"type\":\"hashtag\",\"content\":\"#SalesStrategy\",\"indices\":[257,271],\"text\":\"#SalesStrategy\",\"url\":\"https://www.facebook.com/hashtag/SalesStrategy\"},{\"type\":\"hashtag\",\"content\":\"#ProposalTips\",\"indices\":[272,285],\"text\":\"#ProposalTips\",\"url\":\"https://www.facebook.com/hashtag/ProposalTips\"}],\"title\":null,\"firstComment\":null,\"linkAttachment\":null}}"
+      },
+      {
+        "type": "text",
+        "text": "{\"rateLimit\":[{\"remaining\":146,\"resetSeconds\":526},{\"remaining\":578,\"resetSeconds\":60835},{\"remaining\":799,\"resetSeconds\":602849}]}"
+      }
+    ]
+  },
+  "jsonrpc": "2.0",
+  "id": 1
+}
+Sun Dec  6 08:00:36 AM EST 2026: DONE - Posted with expanded content variety
+
+To stop or manage this job, send me a new message (e.g. "stop reminder optirfp-linkedin-daily").
