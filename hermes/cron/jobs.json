@@ -18,18 +18,18 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 184
+        "completed": 185
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-08T04:30:00-05:00",
-      "last_run_at": "2026-12-06T04:32:42.737436-05:00",
+      "next_run_at": "2026-12-09T04:30:00-05:00",
+      "last_run_at": "2026-12-07T04:34:29.174983-05:00",
       "last_status": "ok",
       "last_error": null,
-      "deliver": "telegram:___ID___",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-07T04:33:22.400304-05:00",
-        "by": "herby-Virtual-Machine:2214541:ab78490ca3d14140a906021003c307c5"
+        "at": "2026-12-08T04:30:09.802438-05:00",
+        "by": "herby-Virtual-Machine:2214541:81d8f4a1455e43bda59c487f03203967"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T04:30:00-05:00",
-        "dispatched_at": "2026-12-07T04:30:06.567198-05:00",
+        "scheduled_at": "2026-12-08T04:30:00-05:00",
+        "dispatched_at": "2026-12-08T04:30:06.568208-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "37a5c951a0b24895b52cd63bf5e7b80c"
+        "e2ebda9cf2234dab97c1d1e4d378053a"
       ]
     },
     {
@@ -72,18 +72,18 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 139
+        "completed": 140
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-12-06T08:00:40.650238-05:00",
+      "next_run_at": "2026-12-08T08:00:00-05:00",
+      "last_run_at": "2026-12-07T08:01:06.848671-05:00",
       "last_status": "ok",
       "last_error": null,
-      "deliver": "telegram",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T08:00:00-05:00",
-        "dispatched_at": "2026-12-06T08:00:06.570391-05:00",
+        "scheduled_at": "2026-12-07T08:00:00-05:00",
+        "dispatched_at": "2026-12-07T08:00:06.567446-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -172,19 +172,19 @@
       "schedule_display": "0 8,12,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 209
+        "completed": 212
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-15T19:55:41.454702-04:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-12-06T16:23:30.844005-05:00",
+      "next_run_at": "2026-12-08T08:00:00-05:00",
+      "last_run_at": "2026-12-07T16:08:10.766969-05:00",
       "last_status": "error",
-      "last_error": "Tales Untold 20:00 ET slot failed twice.\n\narm=H | title=Teke Teke Explained: The Legend From Japan | 108 words | scheduled 2026-12-06 20:00 ET\n\nAttempt 1 (16:00): Pipeline reached HyperFrames render phase, then failed with low disk space. Only 0.9 GB free on /dev/sda2 (124G total, 117G used, 100% full). HyperFrames refused to start.\n\nAttempt 2 (16:16, after 5 min wait + log entry removal): Pipeline regenerated TTS (40.49s, 47s after Whisper) and 5 of 6 images. The 6th POYO image task (DSBMPHCRTMS2JYPS) failed repeatedly with Unknown error and the pipeline polled it in an infinite retry loop. The command hit the 600s timeout and was killed. No arm_log entry was written because the process was interrupted. I removed the stale .slot_lock_2026-12-06_200000 afterward.\n\nRoot cause appears to be disk space. The pipeline cannot render without freeing space. I also noticed the 18:00 and 19:00 ET slots for today both show failed in arm_log.json.\n\nWhat to do: Free disk space on the host before the next run. The tales-untold workspace is 22G (16.6G in mp4s), and /var/log/journal holds another 2.8G that could not be vacuumed without sudo.",
+      "last_error": "RuntimeError: HTTP 400: Provider returned error",
       "last_delivery_error": null,
-      "deliver": "origin",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -195,19 +195,19 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
-      "failure_streak": 25,
+      "failure_streak": 28,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T16:00:00-05:00",
-        "dispatched_at": "2026-12-06T16:00:06.567378-05:00",
+        "scheduled_at": "2026-12-07T16:00:00-05:00",
+        "dispatched_at": "2026-12-07T16:00:06.566996-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-06T16:23:30.844005-05:00",
-        "detail": "Tales Untold 20:00 ET slot failed twice.\n\narm=H | title=Teke Teke Explained: The Legend From Japan | 108 words | scheduled 2026-12-06 20:00 ET\n\nAttempt 1 (16:00): Pipeline reached HyperFrames render phase, then failed with low disk space. Only 0.9 GB free on /dev/sda2 (124G total, 117G used, 100% full). HyperFrames refused to start.\n\nAttempt 2 (16:16, after 5 min wait + log entry removal): Pipeline regenerated TTS (40.49s, 47s after Whisper) and 5 of 6 images. The 6th POYO image task (DSBMPHCRTMS2JYPS) failed repeatedly with Unknown error and the pipeline polled it in an infinite retry loop. The command hit the 600s timeout and was killed. No arm_log entry was written because the process was interrupted. I removed the stale .slot_lock_2026-12-06_200000 afterward.\n\nRoot cause appears to be disk space. The pipeline cannot render without freeing space. I also noticed the 18:00 and 19:00 ET slots for today both show failed in arm_log.json.\n\nWhat to do: Free disk space on the host before the next run. The tales-untold workspace is 22G (16.6G in mp4s), and /var/log/journal holds another 2.8G that could not be vacuumed without sudo."
+        "at": "2026-12-07T16:08:10.766969-05:00",
+        "detail": "RuntimeError: HTTP 400: Provider returned error"
       },
       "canonical_completions": [
-        "beeb___ID___fd08029d99c46"
+        "adf0a1c8ac8a433f9da1f1383f3f2409"
       ]
     },
     {
@@ -339,15 +339,15 @@
       "schedule_display": "0 */4 * * *",
       "repeat": {
         "times": null,
-        "completed": 477
+        "completed": 483
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T18:37:03.954111-04:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-12-07T04:00:18.904055-05:00",
+      "next_run_at": "2026-12-08T08:00:00-05:00",
+      "last_run_at": "2026-12-08T04:00:18.128743-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -364,8 +364,8 @@
       "workdir": "/home/herby/.hermes/scripts",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T04:00:00-05:00",
-        "dispatched_at": "2026-12-07T04:00:06.567289-05:00",
+        "scheduled_at": "2026-12-08T04:00:00-05:00",
+        "dispatched_at": "2026-12-08T04:00:06.567189-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -410,7 +410,7 @@
       "last_error": null,
       "last_delivery_error": null,
       "failure_streak": 0,
-      "deliver": "origin",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -460,20 +460,20 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 69
+        "completed": 70
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-07T08:00:00-05:00",
-      "last_run_at": "2026-12-06T08:00:26.580189-05:00",
+      "next_run_at": "2026-12-08T08:00:00-05:00",
+      "last_run_at": "2026-12-07T08:00:37.013385-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-06T08:00:18-05:00] === LotSignal Daily Pipeline ===\n[2026-12-06T08:00:18-05:00] Generating draft...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-07T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-07T08:00:19-05:00] Generating draft...\n[2026-12-07T08:00:31-05:00] Draft generated: draft_20261207_080019\n[2026-12-07T08:00:31-05:00] Running compliance check...\n[2026-12-07T08:00:31-05:00] Compliance result: PASS\n[2026-12-07T08:00:31-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 46,
-      "deliver": "origin",
+      "failure_streak": 47,
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -485,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T08:00:00-05:00",
-        "dispatched_at": "2026-12-06T08:00:06.570391-05:00",
+        "scheduled_at": "2026-12-07T08:00:00-05:00",
+        "dispatched_at": "2026-12-07T08:00:06.567446-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-06T08:00:26.580189-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-06T08:00:18-05:00] === LotSignal Daily Pipeline ===\n[2026-12-06T08:00:18-05:00] Generating draft..."
+        "at": "2026-12-07T08:00:37.013385-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-07T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-07T08:00:19-05:00] Generating draft...\n[2026-12-07T08:00:31-05:00] Draft generated: draft_20261207_080019\n[2026-12-07T08:00:31-05:00] Running compliance check...\n[2026-12-07T08:00:31-05:00] Compliance result: PASS\n[2026-12-07T08:00:31-05:00] Sending approval notification..."
       }
     },
     {
@@ -520,20 +520,20 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 72
+        "completed": 73
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-07T10:00:00-05:00",
-      "last_run_at": "2026-12-06T10:00:15.230418-05:00",
+      "next_run_at": "2026-12-08T10:00:00-05:00",
+      "last_run_at": "2026-12-07T10:00:14.523551-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "failure_streak": 0,
-      "deliver": "origin",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -545,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T10:00:00-05:00",
-        "dispatched_at": "2026-12-06T10:00:06.567026-05:00",
+        "scheduled_at": "2026-12-07T10:00:00-05:00",
+        "dispatched_at": "2026-12-07T10:00:06.569573-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -576,20 +576,20 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 71
+        "completed": 72
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-07T12:30:00-05:00",
-      "last_run_at": "2026-12-06T12:30:14.762052-05:00",
+      "next_run_at": "2026-12-08T12:30:00-05:00",
+      "last_run_at": "2026-12-07T12:30:11.518263-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "failure_streak": 0,
-      "deliver": "origin",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -601,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T12:30:00-05:00",
-        "dispatched_at": "2026-12-06T12:30:06.567349-05:00",
+        "scheduled_at": "2026-12-07T12:30:00-05:00",
+        "dispatched_at": "2026-12-07T12:30:06.567336-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -632,20 +632,20 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 71
+        "completed": 72
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-07T14:00:00-05:00",
-      "last_run_at": "2026-12-06T14:00:15.427461-05:00",
+      "next_run_at": "2026-12-08T14:00:00-05:00",
+      "last_run_at": "2026-12-07T14:00:13.201268-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
       "failure_streak": 0,
-      "deliver": "origin",
+      "deliver": "local",
       "origin": {
         "platform": "telegram",
         "chat_id": "___ID___",
@@ -657,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T14:00:00-05:00",
-        "dispatched_at": "2026-12-06T14:00:06.567315-05:00",
+        "scheduled_at": "2026-12-07T14:00:00-05:00",
+        "dispatched_at": "2026-12-07T14:00:06.567107-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -688,19 +688,19 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 67
+        "completed": 68
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T10:43:30.605842-04:00",
-      "next_run_at": "2026-12-07T09:00:00-05:00",
-      "last_run_at": "2026-12-06T09:00:11.361841-05:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-08T09:00:00-05:00",
+      "last_run_at": "2026-12-07T09:00:11.810839-05:00",
+      "last_status": "error",
+      "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 165, in <module>\n    refill_schedule(days_ahead=7)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 143, in refill_schedule\n    story = make_story(arm, e[\"name\"], e[\"region\"], e.get(\"category\",\"spirit\"), hook)\n  File \"/home/herby/.openclaw/workspace/tales-untold/arm_schedule_refill.py\", line 64, in make_story\n    import story_templates as _T\nModuleNotFoundError: No module named 'story_templates'",
       "last_delivery_error": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "local",
       "origin": {
         "platform": "telegram",
@@ -713,10 +713,14 @@
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T09:00:00-05:00",
-        "dispatched_at": "2026-12-06T09:00:06.567801-05:00",
+        "scheduled_at": "2026-12-07T09:00:00-05:00",
+        "dispatched_at": "2026-12-07T09:00:06.567433-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
+      },
+      "last_failure": {
+        "at": "2026-12-07T09:00:11.810839-05:00",
+        "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 165, in <module>\n    refill_schedule(days_ahead=7)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 143, in refill_schedule\n    story = make_story(arm, e[\"name\"], e[\"region\"], e.get(\"category\",\"spirit\"), hook)\n  File \"/home/herby/.openclaw/workspace/tales-untold/arm_schedule_refill.py\", line 64, in make_story\n    import story_templates as _T\nModuleNotFoundError: No module named 'story_templates'"
       }
     },
     {
@@ -744,15 +748,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 737
+        "completed": 749
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-06T21:26:33.721625-04:00",
-      "next_run_at": "2026-12-07T06:00:00-05:00",
-      "last_run_at": "2026-12-07T04:00:15.224538-05:00",
+      "next_run_at": "2026-12-08T06:00:00-05:00",
+      "last_run_at": "2026-12-08T04:00:12.020872-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -769,8 +773,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T04:00:00-05:00",
-        "dispatched_at": "2026-12-07T04:00:06.567289-05:00",
+        "scheduled_at": "2026-12-08T04:00:00-05:00",
+        "dispatched_at": "2026-12-08T04:00:06.567189-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
@@ -780,5 +784,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-07T04:33:22.401314-05:00"
+  "updated_at": "2026-12-08T04:30:09.803218-05:00"
 }
