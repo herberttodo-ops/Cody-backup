@@ -30,7 +30,7 @@
     "view_count": 1
   },
   "ai-sales-agents": {
-    "archived_at": null,
+    "archived_at": "2026-12-09T01:11:17.927441+00:00",
     "created_at": "2026-10-28T18:54:08.926999+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-11-02T20:55:39.135550+00:00",
@@ -40,7 +40,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
@@ -55,7 +55,7 @@
     "patch_count": 37,
     "patch_generation": 9,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 60,
     "view_count": 60
   },
@@ -1315,7 +1315,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
@@ -1582,13 +1582,13 @@
     "created_by": null,
     "last_patched_at": "2026-12-05T21:49:41.066854+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-07T21:00:12.041995+00:00",
+    "last_used_at": "2026-12-08T21:00:12.285958+00:00",
     "last_viewed_at": "2026-12-05T21:49:36.320499+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 112,
+    "use_count": 115,
     "view_count": 19
   },
   "tales-untold-video-creator": {
@@ -1833,7 +1833,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "active",
+    "state": "stale",
     "use_count": 0,
     "view_count": 0
   },
