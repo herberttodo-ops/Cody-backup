@@ -1,0 +1,11 @@
+{
+  "params": {
+    "job_id": "36a5568db076",
+    "request_id": "75678c3aa69a4ba7ac1dadef0c8292e4",
+    "extra_prompt": null
+  },
+  "receipt": {
+    "session_id": "___LONG_STRING___",
+    "admission_id": "dd6d8545af8d44d0a7ab098fc22315e5"
+  }
+}

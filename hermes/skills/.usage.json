@@ -1552,13 +1552,13 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-03T14:00:15.065363+00:00",
+    "last_used_at": "2026-12-10T14:00:12.587324+00:00",
     "last_viewed_at": "2026-10-01T15:47:21.572051+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 12,
+    "use_count": 13,
     "view_count": 1
   },
   "tales-untold-horror-shorts": {
@@ -1582,13 +1582,13 @@
     "created_by": null,
     "last_patched_at": "2026-12-05T21:49:41.066854+00:00",
     "last_reused_patch_generation": 7,
-    "last_used_at": "2026-12-09T21:00:11.750490+00:00",
+    "last_used_at": "2026-12-10T21:00:14.734973+00:00",
     "last_viewed_at": "2026-12-05T21:49:36.320499+00:00",
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
     "state": "active",
-    "use_count": 118,
+    "use_count": 121,
     "view_count": 19
   },
   "tales-untold-video-creator": {
@@ -1857,13 +1857,15 @@
     "created_at": "2026-08-11T18:12:45.268198+00:00",
     "created_by": null,
     "last_patched_at": null,
-    "last_used_at": "2026-08-28T20:58:40.390936+00:00",
-    "last_viewed_at": "2026-08-28T20:58:40.321319+00:00",
+    "last_reused_patch_generation": 0,
+    "last_used_at": "2026-12-11T04:14:09.513288+00:00",
+    "last_viewed_at": "2026-12-11T04:14:09.473872+00:00",
     "patch_count": 0,
+    "patch_generation": 0,
     "pinned": false,
     "state": "stale",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 7,
+    "view_count": 7
   },
   "yuanbao": {
     "archived_at": null,
