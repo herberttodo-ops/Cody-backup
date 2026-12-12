@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 188
+        "completed": 189
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-12T04:30:00-05:00",
-      "last_run_at": "2026-12-10T04:32:00.083745-05:00",
+      "next_run_at": "2026-12-13T04:30:00-05:00",
+      "last_run_at": "2026-12-11T04:32:13.487493-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-11T04:30:11.833450-05:00",
-        "by": "herby-Virtual-Machine:2214541:069e4c___ID___b27c99b4a0422f38"
+        "at": "2026-12-12T04:30:09.688693-05:00",
+        "by": "herby-Virtual-Machine:2214541:6547982d64bd409f98a8c92ad5c36678"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T04:30:00-05:00",
-        "dispatched_at": "2026-12-11T04:30:06.568274-05:00",
+        "scheduled_at": "2026-12-12T04:30:00-05:00",
+        "dispatched_at": "2026-12-12T04:30:06.569101-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "617fdfeb4a8b4510b9f3b9fede4dd266"
+        "75678c3aa69a4ba7ac1dadef0c8292e4"
       ]
     },
     {
@@ -72,15 +72,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 143
+        "completed": 144
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-11T08:00:00-05:00",
-      "last_run_at": "2026-12-10T08:00:53.863604-05:00",
+      "next_run_at": "2026-12-12T08:00:00-05:00",
+      "last_run_at": "2026-12-11T08:00:42.691242-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T08:00:00-05:00",
-        "dispatched_at": "2026-12-10T08:00:06.567570-05:00",
+        "scheduled_at": "2026-12-11T08:00:00-05:00",
+        "dispatched_at": "2026-12-11T08:00:06.568207-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -172,17 +172,17 @@
       "schedule_display": "0 8,12,16 * * *",
       "repeat": {
         "times": null,
-        "completed": 221
+        "completed": 224
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-15T19:55:41.454702-04:00",
-      "next_run_at": "2026-12-11T08:00:00-05:00",
-      "last_run_at": "2026-12-10T16:07:56.160059-05:00",
+      "next_run_at": "2026-12-12T08:00:00-05:00",
+      "last_run_at": "2026-12-11T16:06:26.831485-05:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Provider returned error",
+      "last_error": "arm=S | \"Eloko Explained: The Legend From Congo\" | 107 words | 44s\n\nPipeline produced the video successfully and uploaded to Google Drive, but failed at scheduling/upload to YouTube.\n\nError: `google.auth.exceptions.RefreshError: ('invalid_grant: Token has been expired or revoked.')`\n\nBoth Buffer MCP and direct YouTube upload failed. The video file is on Drive; the slot is marked `failed` in arm_log.json. The past four slots show the same failure pattern.\n\nWhat to do: Re-authenticate YouTube by running `/home/herby/.hermes/scripts/youtube_oauth_device.py` and completing the device-code flow.",
       "last_delivery_error": null,
       "deliver": "local",
       "origin": {
@@ -195,19 +195,19 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
-      "failure_streak": 4,
+      "failure_streak": 2,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T16:00:00-05:00",
-        "dispatched_at": "2026-12-10T16:00:06.566906-05:00",
+        "scheduled_at": "2026-12-11T16:00:00-05:00",
+        "dispatched_at": "2026-12-11T16:00:06.570005-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-10T16:07:56.160059-05:00",
-        "detail": "RuntimeError: HTTP 400: Provider returned error"
+        "at": "2026-12-11T16:06:26.831485-05:00",
+        "detail": "arm=S | \"Eloko Explained: The Legend From Congo\" | 107 words | 44s\n\nPipeline produced the video successfully and uploaded to Google Drive, but failed at scheduling/upload to YouTube.\n\nError: `google.auth.exceptions.RefreshError: ('invalid_grant: Token has been expired or revoked.')`\n\nBoth Buffer MCP and direct YouTube upload failed. The video file is on Drive; the slot is marked `failed` in arm_log.json. The past four slots show the same failure pattern.\n\nWhat to do: Re-authenticate YouTube by running `/home/herby/.hermes/scripts/youtube_oauth_device.py` and completing the device-code flow."
       },
       "canonical_completions": [
-        "7ae268f9e39b457db12aa67d2d40bc47"
+        "00829f65a60e4ab484ffe404c25e1f3f"
       ]
     },
     {
@@ -339,15 +339,15 @@
       "schedule_display": "0 */4 * * *",
       "repeat": {
         "times": null,
-        "completed": 501
+        "completed": 507
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-18T18:37:03.954111-04:00",
-      "next_run_at": "2026-12-11T08:00:00-05:00",
-      "last_run_at": "2026-12-11T04:00:18.607630-05:00",
+      "next_run_at": "2026-12-12T08:00:00-05:00",
+      "last_run_at": "2026-12-12T04:00:17.878317-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -364,8 +364,8 @@
       "workdir": "/home/herby/.hermes/scripts",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T04:00:00-05:00",
-        "dispatched_at": "2026-12-11T04:00:06.567817-05:00",
+        "scheduled_at": "2026-12-12T04:00:00-05:00",
+        "dispatched_at": "2026-12-12T04:00:06.567221-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -460,19 +460,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 73
+        "completed": 74
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-11T08:00:00-05:00",
-      "last_run_at": "2026-12-10T08:00:37.551644-05:00",
+      "next_run_at": "2026-12-12T08:00:00-05:00",
+      "last_run_at": "2026-12-11T08:00:35.923114-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-10T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-10T08:00:19-05:00] Generating draft...\n[2026-12-10T08:00:34-05:00] Draft generated: draft_20261210_080019\n[2026-12-10T08:00:34-05:00] Running compliance check...\n[2026-12-10T08:00:34-05:00] Compliance result: PASS\n[2026-12-10T08:00:34-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-11T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-11T08:00:19-05:00] Generating draft...\n[2026-12-11T08:00:31-05:00] Draft generated: draft_20261211_080019\n[2026-12-11T08:00:31-05:00] Running compliance check...\n[2026-12-11T08:00:32-05:00] Compliance result: PASS\n[2026-12-11T08:00:32-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 50,
+      "failure_streak": 51,
       "deliver": "local",
       "origin": {
         "platform": "telegram",
@@ -485,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T08:00:00-05:00",
-        "dispatched_at": "2026-12-10T08:00:06.567570-05:00",
+        "scheduled_at": "2026-12-11T08:00:00-05:00",
+        "dispatched_at": "2026-12-11T08:00:06.568207-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-10T08:00:37.551644-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-10T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-10T08:00:19-05:00] Generating draft...\n[2026-12-10T08:00:34-05:00] Draft generated: draft_20261210_080019\n[2026-12-10T08:00:34-05:00] Running compliance check...\n[2026-12-10T08:00:34-05:00] Compliance result: PASS\n[2026-12-10T08:00:34-05:00] Sending approval notification..."
+        "at": "2026-12-11T08:00:35.923114-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-11T08:00:19-05:00] === LotSignal Daily Pipeline ===\n[2026-12-11T08:00:19-05:00] Generating draft...\n[2026-12-11T08:00:31-05:00] Draft generated: draft_20261211_080019\n[2026-12-11T08:00:31-05:00] Running compliance check...\n[2026-12-11T08:00:32-05:00] Compliance result: PASS\n[2026-12-11T08:00:32-05:00] Sending approval notification..."
       }
     },
     {
@@ -520,15 +520,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 76
+        "completed": 77
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-11T10:00:00-05:00",
-      "last_run_at": "2026-12-10T10:00:12.218368-05:00",
+      "next_run_at": "2026-12-12T10:00:00-05:00",
+      "last_run_at": "2026-12-11T10:00:12.072831-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -545,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T10:00:00-05:00",
-        "dispatched_at": "2026-12-10T10:00:06.567327-05:00",
+        "scheduled_at": "2026-12-11T10:00:00-05:00",
+        "dispatched_at": "2026-12-11T10:00:06.567891-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -576,15 +576,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 75
+        "completed": 76
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-11T12:30:00-05:00",
-      "last_run_at": "2026-12-10T12:30:11.536705-05:00",
+      "next_run_at": "2026-12-12T12:30:00-05:00",
+      "last_run_at": "2026-12-11T12:30:10.792564-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -601,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T12:30:00-05:00",
-        "dispatched_at": "2026-12-10T12:30:06.567174-05:00",
+        "scheduled_at": "2026-12-11T12:30:00-05:00",
+        "dispatched_at": "2026-12-11T12:30:06.567978-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -632,15 +632,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 75
+        "completed": 76
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-11T14:00:00-05:00",
-      "last_run_at": "2026-12-10T14:00:12.631196-05:00",
+      "next_run_at": "2026-12-12T14:00:00-05:00",
+      "last_run_at": "2026-12-11T14:00:13.725671-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -657,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T14:00:00-05:00",
-        "dispatched_at": "2026-12-10T14:00:06.567265-05:00",
+        "scheduled_at": "2026-12-11T14:00:00-05:00",
+        "dispatched_at": "2026-12-11T14:00:06.567357-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -688,19 +688,19 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 71
+        "completed": 72
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T10:43:30.605842-04:00",
-      "next_run_at": "2026-12-11T09:00:00-05:00",
-      "last_run_at": "2026-12-10T09:00:13.880460-05:00",
+      "next_run_at": "2026-12-12T09:00:00-05:00",
+      "last_run_at": "2026-12-11T09:00:10.590106-05:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 165, in <module>\n    refill_schedule(days_ahead=7)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 143, in refill_schedule\n    story = make_story(arm, e[\"name\"], e[\"region\"], e.get(\"category\",\"spirit\"), hook)\n  File \"/home/herby/.openclaw/workspace/tales-untold/arm_schedule_refill.py\", line 64, in make_story\n    import story_templates as _T\nModuleNotFoundError: No module named 'story_templates'",
       "last_delivery_error": null,
-      "failure_streak": 4,
+      "failure_streak": 5,
       "deliver": "local",
       "origin": {
         "platform": "telegram",
@@ -713,13 +713,13 @@
       "workdir": "/home/herby/.openclaw/workspace/tales-untold",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T09:00:00-05:00",
-        "dispatched_at": "2026-12-10T09:00:06.567291-05:00",
+        "scheduled_at": "2026-12-11T09:00:00-05:00",
+        "dispatched_at": "2026-12-11T09:00:06.568186-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-10T09:00:13.880460-05:00",
+        "at": "2026-12-11T09:00:10.590106-05:00",
         "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 165, in <module>\n    refill_schedule(days_ahead=7)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/home/herby/.hermes/scripts/tale_arm_schedule_refill.py\", line 143, in refill_schedule\n    story = make_story(arm, e[\"name\"], e[\"region\"], e.get(\"category\",\"spirit\"), hook)\n  File \"/home/herby/.openclaw/workspace/tales-untold/arm_schedule_refill.py\", line 64, in make_story\n    import story_templates as _T\nModuleNotFoundError: No module named 'story_templates'"
       }
     },
@@ -748,15 +748,15 @@
       "schedule_display": "0 */2 * * *",
       "repeat": {
         "times": null,
-        "completed": 785
+        "completed": 797
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-06T21:26:33.721625-04:00",
-      "next_run_at": "2026-12-11T06:00:00-05:00",
-      "last_run_at": "2026-12-11T04:00:12.024185-05:00",
+      "next_run_at": "2026-12-12T06:00:00-05:00",
+      "last_run_at": "2026-12-12T04:00:11.658126-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -773,8 +773,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T04:00:00-05:00",
-        "dispatched_at": "2026-12-11T04:00:06.567817-05:00",
+        "scheduled_at": "2026-12-12T04:00:00-05:00",
+        "dispatched_at": "2026-12-12T04:00:06.567221-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
@@ -784,5 +784,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T04:30:11.834265-05:00"
+  "updated_at": "2026-12-12T04:30:09.689519-05:00"
 }
