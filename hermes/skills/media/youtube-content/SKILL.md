@@ -83,7 +83,8 @@ After fetching the transcript, format it based on what the user asks for:
 ## Workflow
 
 1. **Fetch** the transcript using `terminal` and the prepared Python with `--text-only --timestamps`.
-2. **Validate**: confirm the output is non-empty and in the expected language. If empty, retry without `--language` to get any available transcript. If still empty, tell the user the video likely has transcripts disabled.
+2. **Validate**: confirm the output is non-empty and in the expected language. If empty, retry without `--language` to get any available transcript. If still empty, tell the user the video likely has transcripts disabled. Also check word count: a "transcript" of a few hundred words is the video description, not captions — discard it and pick a different video rather than summarizing the description as if it were the episode.
+3. **Channel-level research** (review many episodes of one channel): catalog with `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(view_count)s" "https://www.youtube.com/@channel/videos"`, pick the relevant videos, fetch transcripts to files in one loop, then fan the files out to parallel `delegate_task` subagents with a structured extraction goal instead of reading tens of thousands of words into your own context.
 3. **Chunk if needed**: if the transcript exceeds ~50K characters, split into overlapping chunks (~40K with 2K overlap) and summarize each chunk before merging.
 4. **Transform** into the requested output format. If the user did not specify a format, default to a summary.
 5. **Verify**: re-read the transformed output to check for coherence, correct timestamps, and completeness before presenting.

@@ -48,6 +48,8 @@ the `cronjob` tool, the `hermes cron` CLI (`list`, `add`, `edit`,
   header/footer instead of being mirrored into the target gateway
   session (keeps role alternation intact).
 
+- **Notification discipline (this user):** Andrew wants zero routine cron output — message him only when he must act. Recipe: routine jobs get `deliver: "local"`; `no_agent` scripts print ONLY when action is needed (empty stdout sends nothing — grep the script's own "healthy" line and exit 0 silently); set `failure_deliver: "origin"` so a broken script still reaches him; agent jobs end their prompt with "respond exactly `[SILENT]` when there is nothing to do"; and any alert is one plain-English message — what is wrong plus what Andrew must do. When he reports notification noise, audit every job's `deliver` target first, then check whether a no_agent script prints status output on healthy runs.
+
 User docs: https://hermes-agent.nousresearch.com/docs/user-guide/features/cron
 
 ### Curator (skill lifecycle)

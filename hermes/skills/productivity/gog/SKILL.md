@@ -46,8 +46,15 @@ Use `gog` for Gmail/Calendar/Drive/Contacts/Sheets/Docs. Requires OAuth setup.
 ## Common Commands
 
 ### Gmail
-- Search: `gog gmail search 'newer_than:7d' --max 10`
+- Search: `gog gmail search 'newer_than:7d' --max 10` (add `--json`; threads come back as `threads[].id`)
 - Send: `gog gmail send --to a@b.com --subject "Hi" --body "Hello"`
+- Reply in thread: `gog gmail send --thread-id <threadId> --reply-all --subject "Re: ..." --body "..."` (threads the reply correctly; `--quote` appends the original)
+- Read a whole thread: `gog gmail thread get <threadId> --json` (all messages; take the latest non-self one)
+- Mark processed: `gog gmail thread modify <threadId> --remove UNREAD --add <labelName>`
+- Create a label: `gog gmail labels create <name>` (returns the Label_N id)
+
+#### Mailbox intake loop (feedback/notification addresses)
+For an address that receives mail you must process (beta feedback, alerts): have the user filter that mail to a dedicated Gmail label, then poll `gog gmail search 'label:<label> is:unread' --max 20 --json`, save each thread via `thread get`, and immediately `thread modify --remove UNREAD --add <label>-processed` so nothing is picked up twice. Poll cheaply (no_agent cron script), hand the saved JSON to an agent job for anything needing judgment. Do the processing by label, never by reading the whole inbox.
 
 ### Calendar
 - List events: `gog calendar events <calendarId> --from <iso> --to <iso>`

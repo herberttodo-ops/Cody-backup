@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 195
+        "completed": 196
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-19T04:30:00-05:00",
-      "last_run_at": "2026-12-17T04:32:29.235053-05:00",
+      "next_run_at": "2026-12-20T04:30:00-05:00",
+      "last_run_at": "2026-12-18T04:32:18.359550-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-18T04:30:14.392140-05:00",
-        "by": "herby-Virtual-Machine:2214541:3e7740e17e89414d9654334e4dff91b7"
+        "at": "2026-12-19T04:30:12.325102-05:00",
+        "by": "herby-Virtual-Machine:2214541:580c___ID___bfd2f73eec3859d"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-18T04:30:00-05:00",
-        "dispatched_at": "2026-12-18T04:30:06.567279-05:00",
+        "scheduled_at": "2026-12-19T04:30:00-05:00",
+        "dispatched_at": "2026-12-19T04:30:06.572905-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "c0baa8c9dde749c2b07eaa26b9c248b9"
+        "ebc1a37a27204e8aa5b20eeb3c910dc5"
       ]
     },
     {
@@ -72,15 +72,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 150
+        "completed": 151
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-18T08:00:00-05:00",
-      "last_run_at": "2026-12-17T08:00:44.836292-05:00",
+      "next_run_at": "2026-12-19T08:00:00-05:00",
+      "last_run_at": "2026-12-18T08:00:35.873156-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T08:00:00-05:00",
-        "dispatched_at": "2026-12-17T08:00:06.567231-05:00",
+        "scheduled_at": "2026-12-18T08:00:00-05:00",
+        "dispatched_at": "2026-12-18T08:00:06.568386-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -460,19 +460,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 80
+        "completed": 81
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-18T08:00:00-05:00",
-      "last_run_at": "2026-12-17T08:00:18.835061-05:00",
+      "next_run_at": "2026-12-19T08:00:00-05:00",
+      "last_run_at": "2026-12-18T08:00:18.547821-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-17T08:00:13-05:00] === LotSignal Daily Pipeline ===\n[2026-12-17T08:00:13-05:00] Generating draft...\n[2026-12-17T08:00:14-05:00] Draft generated: draft_20261217_080013\n[2026-12-17T08:00:14-05:00] Running compliance check...\n[2026-12-17T08:00:15-05:00] Compliance result: PASS\n[2026-12-17T08:00:15-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-18T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-18T08:00:12-05:00] Generating draft...\n[2026-12-18T08:00:14-05:00] Draft generated: draft_20261218_080012\n[2026-12-18T08:00:14-05:00] Running compliance check...\n[2026-12-18T08:00:15-05:00] Compliance result: PASS\n[2026-12-18T08:00:15-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 57,
+      "failure_streak": 58,
       "deliver": "local",
       "origin": {
         "platform": "telegram",
@@ -485,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T08:00:00-05:00",
-        "dispatched_at": "2026-12-17T08:00:06.567231-05:00",
+        "scheduled_at": "2026-12-18T08:00:00-05:00",
+        "dispatched_at": "2026-12-18T08:00:06.568386-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-17T08:00:18.835061-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-17T08:00:13-05:00] === LotSignal Daily Pipeline ===\n[2026-12-17T08:00:13-05:00] Generating draft...\n[2026-12-17T08:00:14-05:00] Draft generated: draft_20261217_080013\n[2026-12-17T08:00:14-05:00] Running compliance check...\n[2026-12-17T08:00:15-05:00] Compliance result: PASS\n[2026-12-17T08:00:15-05:00] Sending approval notification..."
+        "at": "2026-12-18T08:00:18.547821-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-18T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-18T08:00:12-05:00] Generating draft...\n[2026-12-18T08:00:14-05:00] Draft generated: draft_20261218_080012\n[2026-12-18T08:00:14-05:00] Running compliance check...\n[2026-12-18T08:00:15-05:00] Compliance result: PASS\n[2026-12-18T08:00:15-05:00] Sending approval notification..."
       }
     },
     {
@@ -520,15 +520,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 83
+        "completed": 84
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-18T10:00:00-05:00",
-      "last_run_at": "2026-12-17T10:00:12.193325-05:00",
+      "next_run_at": "2026-12-19T10:00:00-05:00",
+      "last_run_at": "2026-12-18T10:00:11.070335-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -545,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T10:00:00-05:00",
-        "dispatched_at": "2026-12-17T10:00:06.568582-05:00",
+        "scheduled_at": "2026-12-18T10:00:00-05:00",
+        "dispatched_at": "2026-12-18T10:00:06.567169-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -576,15 +576,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 82
+        "completed": 83
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-18T12:30:00-05:00",
-      "last_run_at": "2026-12-17T12:30:10.731139-05:00",
+      "next_run_at": "2026-12-19T12:30:00-05:00",
+      "last_run_at": "2026-12-18T12:30:10.731810-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -601,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T12:30:00-05:00",
-        "dispatched_at": "2026-12-17T12:30:06.567115-05:00",
+        "scheduled_at": "2026-12-18T12:30:00-05:00",
+        "dispatched_at": "2026-12-18T12:30:06.567326-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -632,15 +632,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 82
+        "completed": 83
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-18T14:00:00-05:00",
-      "last_run_at": "2026-12-17T14:00:10.771413-05:00",
+      "next_run_at": "2026-12-19T14:00:00-05:00",
+      "last_run_at": "2026-12-18T14:00:10.680036-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -657,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T14:00:00-05:00",
-        "dispatched_at": "2026-12-17T14:00:06.567618-05:00",
+        "scheduled_at": "2026-12-18T14:00:00-05:00",
+        "dispatched_at": "2026-12-18T14:00:06.567282-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -782,7 +782,176 @@
         "at": "2026-12-06T22:00:14.318797-05:00",
         "detail": "Script exited with code 1\nstdout:\n=== Tales Untold Watchdog 2026-12-06 22:00 ET ===\n  Videos produced today: 0\n  Pipeline failures detected: ['pipeline_20261206_161638.log', 'pipeline_20261206_160028.log', 'pipeline_20261206_120821.log', 'pipeline_20261206_120048.log', 'pipeline_20261206_080957.log']\n[ALERT] Tales Untold Watchdog: 2026-12-06 — 3 missed/disputed slot(s):\n  • Slot 18:00 ET — Buffer schedule FAILED (pipeline_20261206_080957.log)\n  • Slot 19:00 ET — Buffer schedule FAILED (pipeline_20261206_120821.log)\n  • Slot 20:00 ET — Buffer schedule FAILED (pipeline_20261206_161638.log)\n\nPipeline failures today: pipeline_20261206_161638.log, pipeline_20261206_160028.log, pipeline_20261206_120821.log, pipeline_20261206_120048.log, pipeline_20261206_080957.log"
       }
+    },
+    {
+      "id": "16185ddb0a21",
+      "name": "lotsignal-beta-intake",
+      "prompt": "",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": "lotsignal_beta_intake.sh",
+      "no_agent": true,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 15,
+        "display": "every 15m"
+      },
+      "schedule_display": "every 15m",
+      "repeat": {
+        "times": null,
+        "completed": 28
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-18T20:51:44.723171-05:00",
+      "next_run_at": "2026-12-19T04:34:11.645517-05:00",
+      "last_run_at": "2026-12-19T04:19:11.645517-05:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "___ID___",
+        "chat_name": "Andrew",
+        "thread_id": null,
+        "user_id": "___ID___",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": "/home/herby/.hermes/lotsignal-beta",
+      "failure_deliver": "origin",
+      "last_dispatch": {
+        "scheduled_at": "2026-12-19T04:18:11.504547-05:00",
+        "dispatched_at": "2026-12-19T04:19:06.567278-05:00",
+        "lateness_seconds": 55.1,
+        "kind": "on_time"
+      },
+      "fire_claim": null
+    },
+    {
+      "id": "d014cebd4a46",
+      "name": "lotsignal-beta-triage",
+      "prompt": "LotSignal beta feedback triage. You process new beta tester feedback emails for the LotSignal app (B2B SaaS for car dealerships; buyers are dealer Owners, GMs, Used Car Managers).\n\nData locations:\n- Config: /home/herby/.hermes/lotsignal-beta/config.json (github_repo may be null = not yet supplied; handle gracefully)\n- New raw emails: /home/herby/.hermes/lotsignal-beta/inbox/<threadId>.json (Gmail thread JSON from gog)\n- Move processed files to /home/herby/.hermes/lotsignal-beta/triaged/\n- Ledger (append-only): /home/herby/.hermes/lotsignal-beta/state/ledger.md (create if missing)\n\nGOG CLI (Gmail): /home/linuxbrew/.linuxbrew/bin/gog\n\nFor each file in inbox/:\n1. Parse the thread JSON. Use the LATEST message from the tester. Extract: tester email, name, dealership (from signature or email domain), subject, body.\n2. SKIP (move to triaged/, log as skipped) if: the message is from andrew/herby, an auto-reply, a bounce, or has no actionable content.\n3. Classify: bug | feature | ux | question. Severity: blocker (app unusable or data wrong), major (a feature broken), minor (cosmetic/annoyance), none (not a bug).\n4. Dedupe: read the ledger. If the same issue from the same tester is already tracked, append a note to that ledger entry instead of duplicating.\n5. GitHub issue: ONLY if config github_repo is set (format owner/repo). Split it, then use the Composio tool mcp__composio__github_create_an_issue. Title: \"[beta] <short title>\". Body: classification, severity, tester name/email, dealership, app area, verbatim problem description, and the Gmail threadId for reference. Labels: beta plus the classification. If github_repo is null, record the item in the ledger marked GITHUB-ISSUE-PENDING and continue.\n6. Acknowledgment email (always send, even when repo is pending):\n   /home/linuxbrew/.linuxbrew/bin/gog gmail send --thread-id <threadId> --reply-all --subject \"Re: <original subject>\" --body \"<body>\"\n   Body rules: plain text, no em dashes, no exclamation marks, no timeline promises. Thank them by first name, confirm receipt, give the tracking reference (GitHub issue number, or FB-<first 8 chars of threadId> when repo pending), one line on what happens next (the team reviews beta feedback continuously; blockers are handled first). Sign off \"LotSignal Team\". If they asked a how-to question you can answer confidently from the email alone, answer it briefly; otherwise say it was routed to the team.\n7. Append a ledger entry: ISO date | threadId | tester | dealership | classification | severity | issue ref | ack sent y/n | one-line summary.\n8. Move the file from inbox/ to triaged/.\n\nFix notifications: if config github_repo is set, also call ___LONG_STRING___ for state=closed. For each closed issue whose ledger entry is not yet marked notified, reply on that tester's Gmail thread (same gog send pattern): the issue they reported (<title>) is fixed and rolls out in the next release; thank them for reporting it. Mark the ledger entry notified. Skip this whole step when github_repo is null.\n\nFINAL RESPONSE RULES: if there was nothing to do (empty inbox, no new closures), respond with exactly [SILENT] and nothing else. Otherwise give Andrew a short plain summary: what came in (severities), what issues were created, what emails were sent. If a blocker-severity bug arrived or any step failed, start the summary with ACTION NEEDED and say exactly what you need from Andrew.",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 60,
+        "display": "every 60m"
+      },
+      "schedule_display": "every 60m",
+      "repeat": {
+        "times": null,
+        "completed": 7
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-18T20:51:45.129801-05:00",
+      "next_run_at": "2026-12-19T04:58:20.694132-05:00",
+      "last_run_at": "2026-12-19T03:58:20.694132-05:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "___ID___",
+        "chat_name": "Andrew",
+        "thread_id": null,
+        "user_id": "___ID___",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": "/home/herby/.hermes/lotsignal-beta",
+      "last_dispatch": {
+        "scheduled_at": "2026-12-19T03:57:20.912732-05:00",
+        "dispatched_at": "2026-12-19T03:58:06.567531-05:00",
+        "lateness_seconds": 45.7,
+        "kind": "on_time"
+      },
+      "fire_claim": null,
+      "canonical_completions": [
+        "cc808354aedf481eaca59002e781c4df"
+      ]
+    },
+    {
+      "id": "16e57381de5a",
+      "name": "lotsignal-beta-weekly-digest",
+      "prompt": "Weekly LotSignal beta feedback digest for Andrew (B2B SaaS for car dealerships; testers are dealer Owners/GMs/Used Car Managers).\n\nRead /home/herby/.hermes/lotsignal-beta/state/ledger.md (all entries) and /home/herby/.hermes/lotsignal-beta/config.json. If config github_repo is set (owner/repo), also call ___LONG_STRING___ for open issues.\n\nProduce a concise plain-text digest (no em dashes, no exclamation marks):\n- This week: N new items, split by bug/feature/ux/question, severity breakdown\n- Top 3 themes across all feedback so far (quote tester language where useful)\n- Most active testers and dealerships\n- Open blockers and majors (list each with age in days)\n- Churn-risk flags: any dealership with 3+ items, or a blocker/major older than 7 days\n- Recommended focus for next week: 2 to 3 bullets\n- If config github_repo is null, note that GitHub issue creation is pending the repo name from Andrew\n\nIf the week was quiet, say so in 2 lines instead of forcing sections.",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1",
+        "display": "every monday 9am"
+      },
+      "schedule_display": "every monday 9am",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-12-18T20:51:45.451664-05:00",
+      "next_run_at": "2026-12-21T09:00:00-05:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "___ID___",
+        "chat_name": "Andrew",
+        "thread_id": null,
+        "user_id": "___ID___",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": "/home/herby/.hermes/lotsignal-beta",
+      "timezone": "America/New_York"
     }
   ],
-  "updated_at": "2026-12-18T04:30:14.393109-05:00"
+  "updated_at": "2026-12-19T04:30:12.325963-05:00"
 }
