@@ -18,15 +18,15 @@
       "schedule_display": "30 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 203
+        "completed": 204
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-04-05T17:06:06.321746-04:00",
-      "next_run_at": "2026-12-27T04:30:00-05:00",
-      "last_run_at": "2026-12-25T04:31:42.517961-05:00",
+      "next_run_at": "2026-12-28T04:30:00-05:00",
+      "last_run_at": "2026-12-26T04:31:45.725376-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -38,18 +38,18 @@
       },
       "last_delivery_error": null,
       "fire_claim": {
-        "at": "2026-12-26T04:30:12.283161-05:00",
-        "by": "herby-Virtual-Machine:2214541:a43cb56bc557423b915c0f7871c3872d"
+        "at": "2026-12-27T04:30:12.269113-05:00",
+        "by": "herby-Virtual-Machine:2214541:fd5eb8e8f1e547ea8e34f0f8d22ced78"
       },
       "failure_streak": 0,
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T04:30:00-05:00",
-        "dispatched_at": "2026-12-26T04:30:06.569206-05:00",
+        "scheduled_at": "2026-12-27T04:30:00-05:00",
+        "dispatched_at": "2026-12-27T04:30:06.567687-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "ec49558b512e4634885ab357f56d5d45"
+        "61212c8aa5264889b637abf964de2847"
       ]
     },
     {
@@ -72,15 +72,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 158
+        "completed": 159
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-14T09:53:18.644425-04:00",
-      "next_run_at": "2026-12-26T08:00:00-05:00",
-      "last_run_at": "2026-12-25T08:00:23.696458-05:00",
+      "next_run_at": "2026-12-27T08:00:00-05:00",
+      "last_run_at": "2026-12-26T08:00:49.007698-05:00",
       "last_status": "ok",
       "last_error": null,
       "deliver": "local",
@@ -98,8 +98,8 @@
       "provider_snapshot": null,
       "model_snapshot": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T08:00:00-05:00",
-        "dispatched_at": "2026-12-25T08:00:06.568825-05:00",
+        "scheduled_at": "2026-12-26T08:00:00-05:00",
+        "dispatched_at": "2026-12-26T08:00:06.567635-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -460,19 +460,19 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 88
+        "completed": 89
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:22.581547-04:00",
-      "next_run_at": "2026-12-26T08:00:00-05:00",
-      "last_run_at": "2026-12-25T08:00:17.504782-05:00",
+      "next_run_at": "2026-12-27T08:00:00-05:00",
+      "last_run_at": "2026-12-26T08:00:19.123619-05:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\n[2026-12-25T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-25T08:00:12-05:00] Generating draft...\n[2026-12-25T08:00:13-05:00] Draft generated: draft_20261225_080012\n[2026-12-25T08:00:13-05:00] Running compliance check...\n[2026-12-25T08:00:14-05:00] Compliance result: PASS\n[2026-12-25T08:00:14-05:00] Sending approval notification...",
+      "last_error": "Script exited with code 1\nstdout:\n[2026-12-26T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-26T08:00:12-05:00] Generating draft...\n[2026-12-26T08:00:13-05:00] Draft generated: draft_20261226_080012\n[2026-12-26T08:00:13-05:00] Running compliance check...\n[2026-12-26T08:00:15-05:00] Compliance result: PASS\n[2026-12-26T08:00:15-05:00] Sending approval notification...",
       "last_delivery_error": null,
-      "failure_streak": 65,
+      "failure_streak": 66,
       "deliver": "local",
       "origin": {
         "platform": "telegram",
@@ -485,14 +485,14 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T08:00:00-05:00",
-        "dispatched_at": "2026-12-25T08:00:06.568825-05:00",
+        "scheduled_at": "2026-12-26T08:00:00-05:00",
+        "dispatched_at": "2026-12-26T08:00:06.567635-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       },
       "last_failure": {
-        "at": "2026-12-25T08:00:17.504782-05:00",
-        "detail": "Script exited with code 1\nstdout:\n[2026-12-25T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-25T08:00:12-05:00] Generating draft...\n[2026-12-25T08:00:13-05:00] Draft generated: draft_20261225_080012\n[2026-12-25T08:00:13-05:00] Running compliance check...\n[2026-12-25T08:00:14-05:00] Compliance result: PASS\n[2026-12-25T08:00:14-05:00] Sending approval notification..."
+        "at": "2026-12-26T08:00:19.123619-05:00",
+        "detail": "Script exited with code 1\nstdout:\n[2026-12-26T08:00:12-05:00] === LotSignal Daily Pipeline ===\n[2026-12-26T08:00:12-05:00] Generating draft...\n[2026-12-26T08:00:13-05:00] Draft generated: draft_20261226_080012\n[2026-12-26T08:00:13-05:00] Running compliance check...\n[2026-12-26T08:00:15-05:00] Compliance result: PASS\n[2026-12-26T08:00:15-05:00] Sending approval notification..."
       }
     },
     {
@@ -520,15 +520,15 @@
       "schedule_display": "0 10 * * *",
       "repeat": {
         "times": null,
-        "completed": 91
+        "completed": 92
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.148485-04:00",
-      "next_run_at": "2026-12-26T10:00:00-05:00",
-      "last_run_at": "2026-12-25T10:00:11.390377-05:00",
+      "next_run_at": "2026-12-27T10:00:00-05:00",
+      "last_run_at": "2026-12-26T10:00:11.866071-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -545,8 +545,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T10:00:00-05:00",
-        "dispatched_at": "2026-12-25T10:00:06.568866-05:00",
+        "scheduled_at": "2026-12-26T10:00:00-05:00",
+        "dispatched_at": "2026-12-26T10:00:06.567228-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -576,15 +576,15 @@
       "schedule_display": "30 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 90
+        "completed": 91
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.282571-04:00",
-      "next_run_at": "2026-12-26T12:30:00-05:00",
-      "last_run_at": "2026-12-25T12:30:10.944491-05:00",
+      "next_run_at": "2026-12-27T12:30:00-05:00",
+      "last_run_at": "2026-12-26T12:30:10.672640-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -601,8 +601,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T12:30:00-05:00",
-        "dispatched_at": "2026-12-25T12:30:06.567308-05:00",
+        "scheduled_at": "2026-12-26T12:30:00-05:00",
+        "dispatched_at": "2026-12-26T12:30:06.567381-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -632,15 +632,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 90
+        "completed": 91
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-28T13:56:44.416019-04:00",
-      "next_run_at": "2026-12-26T14:00:00-05:00",
-      "last_run_at": "2026-12-25T14:00:11.169486-05:00",
+      "next_run_at": "2026-12-27T14:00:00-05:00",
+      "last_run_at": "2026-12-26T14:00:10.991147-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -657,8 +657,8 @@
       "workdir": "/home/herby/.hermes/lotsignal-social",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T14:00:00-05:00",
-        "dispatched_at": "2026-12-25T14:00:06.567121-05:00",
+        "scheduled_at": "2026-12-26T14:00:00-05:00",
+        "dispatched_at": "2026-12-26T14:00:06.567504-05:00",
         "lateness_seconds": 6.6,
         "kind": "on_time"
       }
@@ -806,15 +806,15 @@
       "schedule_display": "every 15m",
       "repeat": {
         "times": null,
-        "completed": 658
+        "completed": 748
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-18T20:51:44.723171-05:00",
-      "next_run_at": "2026-12-26T04:34:10.897684-05:00",
-      "last_run_at": "2026-12-26T04:19:10.897684-05:00",
+      "next_run_at": "2026-12-27T04:34:11.280534-05:00",
+      "last_run_at": "2026-12-27T04:19:11.280534-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -834,9 +834,9 @@
       "workdir": "/home/herby/.hermes/lotsignal-beta",
       "failure_deliver": "origin",
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T04:18:11.022437-05:00",
-        "dispatched_at": "2026-12-26T04:19:06.567414-05:00",
-        "lateness_seconds": 55.5,
+        "scheduled_at": "2026-12-27T04:18:11.144704-05:00",
+        "dispatched_at": "2026-12-27T04:19:06.567748-05:00",
+        "lateness_seconds": 55.4,
         "kind": "on_time"
       },
       "fire_claim": null
@@ -864,15 +864,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 172
+        "completed": 196
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-12-18T20:51:45.129801-05:00",
-      "next_run_at": "2026-12-26T04:43:19.070327-05:00",
-      "last_run_at": "2026-12-26T03:43:19.070327-05:00",
+      "next_run_at": "2026-12-27T05:07:19.204016-05:00",
+      "last_run_at": "2026-12-27T04:07:19.204016-05:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -891,14 +891,14 @@
       "enabled_toolsets": null,
       "workdir": "/home/herby/.hermes/lotsignal-beta",
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T03:42:19.037801-05:00",
-        "dispatched_at": "2026-12-26T03:43:06.567450-05:00",
-        "lateness_seconds": 47.5,
+        "scheduled_at": "2026-12-27T04:06:18.923614-05:00",
+        "dispatched_at": "2026-12-27T04:07:06.568754-05:00",
+        "lateness_seconds": 47.6,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "363bf494eeee4e6cb7ad39b13794eaf2"
+        "aa874992f8ff4c80ab4198aa2a8169eb"
       ]
     },
     {
@@ -963,5 +963,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-26T04:30:12.303150-05:00"
+  "updated_at": "2026-12-27T04:30:12.270072-05:00"
 }

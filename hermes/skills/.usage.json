@@ -5,14 +5,14 @@
     "created_by": null,
     "last_patched_at": "2026-09-10T08:34:14.093590+00:00",
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-20T09:30:18.115145+00:00",
-    "last_viewed_at": "2026-12-20T09:30:17.930706+00:00",
+    "last_used_at": "2026-12-26T14:49:14.198178+00:00",
+    "last_viewed_at": "2026-12-26T14:49:14.027869+00:00",
     "patch_count": 10,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 26,
-    "view_count": 26
+    "use_count": 27,
+    "view_count": 27
   },
   "agent-memory-management": {
     "archived_at": "2026-12-02T01:00:10.409394+00:00",
@@ -382,14 +382,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-09-30T09:34:20.449542+00:00",
-    "last_viewed_at": "2026-09-30T09:34:20.301716+00:00",
+    "last_used_at": "2026-12-26T12:47:15.801165+00:00",
+    "last_viewed_at": "2026-12-26T12:47:15.682813+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 4,
-    "view_count": 4
+    "use_count": 5,
+    "view_count": 5
   },
   "computer-use": {
     "archived_at": "2026-11-10T23:11:33.167967+00:00",
