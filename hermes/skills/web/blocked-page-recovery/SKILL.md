@@ -129,6 +129,17 @@ Detection heuristics the script applies: body under a per-route byte floor;
 meta-refresh/JS-redirect stubs whose target is the original host; interstitial
 titles ("Just a moment", "Redirecting", "Google Search", "Attention Required").
 
+## Reddit specifically
+
+Reddit rate-limits/block-lists aggressively by IP, and most redlib/teddit
+mirrors now sit behind Anubis proof-of-work pages that also deny datacenter
+IPs outright, so the mirror ladder burns time. The reliable route: search the
+thread title (or distinctive quote) with `web_search` — search engines index
+Reddit comment bodies and return them nearly verbatim in result snippets,
+often including top-level replies. Works for anything more than a few hours
+old. For a brand-new thread with no index coverage yet, say so rather than
+hammering mirrors.
+
 ## Proxy relays: don't
 
 Generic "web proxy" relays are man-in-the-middle by construction. Never send

@@ -425,14 +425,17 @@ Run the deploy pipeline:
 Usage: `/deploy production` — `$ARGUMENTS` is replaced with the user's input.
 
 ### Skills (Natural Language Invocation)
-Unlike slash commands (manually invoked), skills in `.claude/skills/` are markdown guides that Claude invokes automatically via natural language when the task matches:
+Unlike slash commands (manually invoked), skills are markdown guides Claude invokes automatically when the task matches. They are directories with a `SKILL.md` carrying YAML frontmatter (`name`, `description` — the description is the trigger, write it as "Use when..."):
+- **Project:** `.claude/skills/<name>/SKILL.md` (team-shared)
+- **Personal:** `~/.claude/skills/<name>/SKILL.md` (all of the user's sessions — put user-wide rules here, e.g. a house UI/UX style skill)
 
 ```markdown
-# .claude/skills/database-migration.md
-When asked to create or modify database migrations:
+---
+name: database-migration
+description: Use when creating or modifying database migrations.
+---
 1. Use Alembic for migration generation
 2. Always create a rollback function
-3. Test migrations against a local database copy
 ```
 
 ## Interactive Session: Keyboard Shortcuts

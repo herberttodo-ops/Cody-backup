@@ -38,6 +38,12 @@ An image generator may save the image to `~/.hermes/generated_images/` and recor
 
 **Fix:** The notifier MUST read `meta["image_path"]` first, then fall back to a sibling `.png`.
 
+### Silent Fallback Reuse Masks Upstream Outages
+
+A fallback that reuses the last good asset (e.g. `ls -t generated_images | head -1` when the generator fails) hides generator outages completely: the pipeline exits 0, posts go out, and the same image repeats for weeks while the upstream API is down (billing lapse, quota, deprecated model).
+
+**Fix:** Log every fallback use loudly, and alert after N consecutive fallback runs (3 is a good default) instead of letting the fallback succeed silently forever. Treat fallback invocation as a degraded state, not success.
+
 ### Telegram 20 MB Upload Cap
 
 Telegram bots reject files over 20 MB server-side; they never land on disk. For large audio/video assets, use a side-channel upload script (not bot file transfer) or reference a hosted URL.

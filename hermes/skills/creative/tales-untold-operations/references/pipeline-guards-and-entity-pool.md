@@ -10,9 +10,13 @@
   the OAuth token (reversible; do not delete).
 
 ## Duration gate
-- Gate is 38-58s. TTS pace puts ~122+ words over 58s (126 words = 62s). New stories are capped at 100-120 words in
-  `arm_schedule_refill.py`. Never raise MAX_DUR; shorten or drop the story. A dropped story's files go to
+- Gate is 38-58s. Word count does NOT predict duration: TTS pacing varies run to run (a 102-word story ran 62s while
+  a 128-word one ran 54s), so tightening the word cap alone cannot keep stories under the gate. `pipeline_v3.py`
+  regenerates the voiceover up to 3 times when it lands over 58s before failing. Stories still target 100-120 words
+  in `arm_schedule_refill.py`. Never raise MAX_DUR; shorten or drop the story. A dropped story's files go to
   `queue_dropped/` and its log entry gets a note.
+- Rerunning a failed slot: `run_arm_slot.py` refuses while the slot has any log entry, so remove the `failed` entry
+  from `data/arm_log.json` first. Heartbeat/watchdog failure counts must skip entries whose note says `dropped`.
 
 ## Entity pool
 - Source: `data/folklore_cryptid_database.json` (205 entities). "Used" must be computed from EXACT entity stems
